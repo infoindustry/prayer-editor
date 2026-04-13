@@ -1,0 +1,1415 @@
+{
+  "language": "az",
+  "direction": "ltr",
+  "sections": [
+    {
+      "id": "search-god",
+      "icon": "🙏",
+      "title": "Allahı axtarma duaları",
+      "color": "#4A6741",
+      "prayers": [
+        {
+          "id": "sg1",
+          "subtitle": "Əgər varsansa – mənə açıl",
+          "text": "Allahım, əgər varsansa – mənə açıl. Eşidib-eşitmədiyini bilmirəm.\nAmma əgər həqiqətənsənsə – özünü mənə göstər. Həqiqəti bilmək, gerçəyi tapmaq istəyirəm.\nSəni tapmaq istəyirəm – dini yox, sistemi yox, Səni.\nMənə Öz yolunu aç ki, Səni tanıyım.\nMənə izzətini göstər, adını açıqla. Amin!",
+          "references": "Çıxış 33:13–18; Məzmur 24:4–5",
+          "comment": "Axtarışçının duası – ilk addım. Musanın Allahdan Öz izzətini göstərməsini istəməsinə əsaslanır.",
+          "image": ""
+        },
+        {
+          "id": "sg2",
+          "subtitle": "Mənə yolu göstər",
+          "text": "Rəbbim, mən azdım. İstiqaməti görmürəm.\nMənə Öz yollarını göstər, yollarımı Özün öyrət.\nMəni Öz həqiqətinə yönəlt və mənə öyrət,\nçünki Sən mənim xilasımın Allahısan.\nHər gün Sənə ümid bağlayıram.",
+          "references": "Məzmur 24(25):4–5",
+          "comment": "24-cü Məzmurun şərhi – azdığını etiraf edən insanın duası.",
+          "image": ""
+        },
+        {
+          "id": "sg3",
+          "subtitle": "Mənə həqiqəti anlamağı öyrət",
+          "text": "Allahım, əgər həqiqət varsa – onu mənə göstər.\nEşitmək istədiyim deyil, əslində nə varsa o.\nGörmək üçün gözlərimi aç.\nEşitmək üçün qulaqlarımı aç.\nVə qəbul etmək üçün mənə ürək ver.",
+          "references": "Məzmur 118(119):18; Yeremya 29:13",
+          "comment": "“Məni axtaracaqsınız və bütün ürəyinizlə axtardığınız zaman Məni tapacaqsınız” – Allahın axtarana vədi.",
+          "image": ""
+        },
+        {
+          "id": "sg4",
+          "subtitle": "Səni tanımağı mənə ver",
+          "text": "Gec sevdim Səni, ey qədim və həmişə təzə Gözəllik!\nGec sevdim Səni!\nSən daxilimdə idin, mən isə – çöldə.\nVə orada Səni axtarırdım.\nSən mənimlə idin, amma mən Səninlə deyildim.\nSən səslədin, qışqırdın – və mənim karlığımı yardın.\nParladın – və korluğumu qovdun.\nMənə toxundun – və mən Sənin sülhünlə alışdım.",
+          "references": "Avqustin, Etiraflar, X.27",
+          "comment": "Avqustinin (354–430) duası. Xristianlıq tarixindəki ən məşhur dualardan biri. Uzun müddət Allahdan qaçan, amma sonda Onun tərəfindən tapılan bir insan tərəfindən yazılmışdır.",
+          "image": ""
+        },
+        {
+          "id": "sg5",
+          "subtitle": "Səndən dadmışam – daha da susayıram",
+          "text": "Ey Allah, mən Səndən dadmışam – indi daha çox susayıram.\nSəndən dadmışam – acım daha da artıb.\nÜrəyimə toxundun – və o, Sənin varlığına susayıb yandı.\nEy Allah, mənə Öz izzətini göstər.\nYalvarıram, mənə Öz izzətini göstər.\nSəni bilmək mənə bəs deyil – Səni tanımaq istəyirəm.",
+          "references": "A. V. Tozer, “Allaha susama”, XX əsr",
+          "comment": "Tozer (1897–1963) – pastor, yazıçı, Allaha susama haqqında ən dərin protestant müəlliflərdən biri. “Allaha susama” onun əsas kitabıdır.",
+          "image": ""
+        },
+        {
+          "id": "sg6",
+          "subtitle": "Anlamaq üçün deyil, iman gətirmək üçün inanıram",
+          "text": "Rəbbim, mən anlamaq üçün iman gətirməyə çalışmıram –\nmən iman gətirmək üçün anlayıram.\nÇünki inanıram ki, iman gətirməsəm, anlamaram.\n\nMənə Səni axtarmağı öyrət.\nSəni axtarana Özünü göstər.\nÇünki Sən mənə öyrətməyincə Səni axtara bilmərəm,\nvə Özünü göstərməyincə səni tapa bilmərəm.\nMənə Səni istəyərək axtarmağı,\nvə Səni axtararaq istəməyi ver.\nMənə Səni sevərək tapmağı,\nvə tapdıqdan sonra Səni sevməyi ver.",
+          "references": "Anselm Kenterberili, “Proslogion”, 1078",
+          "comment": "Anselm (1033–1109) – Kenterberi arxiyepiskopu, filosof və ilahiyyatçı. Onun “anlamaq üçün iman gətirirəm” (credo ut intelligam) düsturu bütün xristian düşüncəsi üçün əsas olmuşdur.",
+          "image": ""
+        },
+        {
+          "id": "sg7",
+          "subtitle": "Məni Öz ürəyinə yaxınlaşdır",
+          "text": "Səmavi Ata, məni Öz ürəyinə elə yaxınlaşdır ki, insanları dəyişdirən dalğaları başlatmaq səlahiyyətini mənə etibar edəsən. Ürəyimi dəyiş. Mənə Sənə can atmağı, Səninlə yaxınlıq yaşamağı öyrət.",
+          "references": "Ürək məktəbi, müqəddimə",
+          "comment": "Türkiyədə pastor Endryu Brensonun daxili çevrilməsinə səbəb olan dua.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "awareness",
+      "icon": "⚡",
+      "title": "Allahı dərk etmək",
+      "color": "#5C4B8A",
+      "prayers": [
+        {
+          "id": "aw1",
+          "subtitle": "Sən kimsən, Rəbbim?",
+          "text": "Rəbbim, Allahımız!\nSənin adın nə qədər əzəmətlidir bütün yer üzündə!\nGöylərə – Sənin əllərinin işinə,\nAy və ulduzlara – Sənin qoyduğuna baxanda,\nİnsan nədir ki, onu yada sən salırsan?\nBəs mən kiməm ki, mənim üçün qayğı çəkirsən?\nSən məni mələklərdən bir az aşağı yaratdın,\nizzət və ehtiramla taclandırdın məni.",
+          "references": "Məzmur 8:2,4–6",
+          "comment": "8-ci Məzmurun şərhi – Allahın əzəməti və Onun insana diqqəti qarşısında heyranlıq.",
+          "image": ""
+        },
+        {
+          "id": "aw2",
+          "subtitle": "Sənin əzəmətini görürəm",
+          "text": "Göylər Sənin izzətini, ey Allah, bəyan edir,\nvə Sənin əllərinin işini göylər carçılıq edir.\nGün günə söz ötürür,\nvə gecə gecəyə biliyi açır.\nHeç bir dil və söz yoxdur ki, onların səsi eşidilməsin.\nSənin yaratdığın hər bir sözdən daha ucadan Səndən danışır.",
+          "references": "Məzmur 18(19):2–5",
+          "comment": "18-ci Məzmurun şərhi – Allah Öz yaratdıqları vasitəsilə danışır.",
+          "image": ""
+        },
+        {
+          "id": "aw3",
+          "subtitle": "Sən müqəddəssən – bəs mən kiməm?",
+          "text": "Müqəddəs, müqəddəs, müqəddəsdir Hər şeyə qadir olan Rəbb Allah,\nO, var idi, var və gələcəkdir.\nBütün yer üzü Sənin izzətinlə doludur.\nVə mən Sənin qarşında dayanıram – layiq olduğuma görə yox,\nSən çağırdığına görə.\nVay mənə – çünki mən natəmiz dodaqlı bir insanam.\nAmma Sən təmizləyirsən. Qəbul edirsən. Çağırırsan.",
+          "references": "Yeşaya 6:1–8; Vəhy 4:8",
+          "comment": "Ehtiram duası. Yeşaya Allahı gördü – və öz natəmizliyini dərk etdi. Amma Allah onu təmizlədi və göndərdi.",
+          "image": ""
+        },
+        {
+          "id": "aw4",
+          "subtitle": "Alov gecəsi",
+          "text": "Rəbbim, mənə elə həqiqi şəkildə açıl ki, sən Blez Paskala açıldın.\nİbrahimin ALLAHI, İshaqın ALLAHI, Yaqubun ALLAHI – filosofların və alimlərin allahı yox.\nƏminlik. Əminlik. Hiss. Sevinc. Sülh. İsa Məsihin ALLAHI.\nMənim Allahım və sizin Allahınız. Dünyanı və ALLAHDAN başqa hər şeyi unutmaq.\nOnu ancaq Müjdədə göstərilən yollarla tapmaq olar.\nSevinc, sevinc, sevinc, sevinc göz yaşları. Mən Ondan ayrıldım.\nMəni, diri su mənbəyini tərk etdilər. Allahım, məni tərk edəcəksən?\nOndan əbədi ayrılmayım. İsa Məsih. İsa Məsih.\nMən Ondan ayrıldım, Ondan qaçdım, danıdım, çarmıxa çəkdim. Ondan heç vaxt ayrılmayım.\nHər şeydən tam və şirin imtina.",
+          "references": "Blez Paskal, “Memorial”, 23 noyabr 1654",
+          "comment": "Paskalın “Alov gecəsi”. Böyük riyaziyyatçı və fizik iki saatlıq Allahın varlığını yaşadı – axşam 22:30-dan gecə 00:30-dək. Bunu pergamentə yazdı və jiletinin astarına tikdi. Ölənə qədər özü ilə gəzdirdi. 1662-ci ildə ölümündən sonra qulluqçusu tərəfindən aşkar edildi.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "repentance",
+      "icon": "💔",
+      "title": "Tövbə duaları",
+      "color": "#8B4513",
+      "prayers": [
+        {
+          "id": "rp1",
+          "subtitle": "Günahlarımı bağışla",
+          "text": "Allahım, böyük mərhəmətinə görə mənə rəhm et.\nVə xeyirxahlığının çoxluğuna görə günahlarımı yuyub təmizlə.\nMəni dəfələrlə təqsirimdən yuy\ngünahımdan təmizlə.\nÇünki öz təqsirlərimi etiraf edirəm,\nvə günahım hər zaman gözümün qabağındadır.\nYalnız Sənin qarşında günah işlətdim\nvə Sənin gözünün qabağında pislik etdim.",
+          "references": "Məzmur 50(51):3–6",
+          "comment": "Davudun Məzmuru – Müqəddəs Kitabın əsas tövbə mətni. Ağır günahı dərk etdikdən sonra yazılmışdır. Bütün dövrlər üçün tövbə modeli.",
+          "image": ""
+        },
+        {
+          "id": "rp2",
+          "subtitle": "Ürəyimi təmizlə",
+          "text": "Allahım, məndə təmiz ürək yarat\nvə daxilimdə doğru ruhu təzələ.\nMəni Öz hüzurundan rədd etmə\nvə Müqəddəs Ruhunu məndən götürmə.\nXilasının sevincini mənə qaytar\nvə könüllü ruhla məni möhkəmləndir.",
+          "references": "Məzmur 50(51):12–14",
+          "comment": "50-ci Məzmurun davamı. Tövbə təkcə peşmançılıq deyil, həm də yeni ürək üçün yalvarışdır.",
+          "image": ""
+        },
+        {
+          "id": "rp3",
+          "subtitle": "Məni dəyiş",
+          "text": "Həyatımın Rəbbi və Ağası!\nMənə tənbəllik, məyusluq, hakimlik etmək həvəsi və boşboğazlıq ruhunu vermə.\nOysa, mənə ismət, təvazökarlıq, səbir və məhəbbət ruhunu bəxş et.\nRəbbim, Padşahım!\nMənə öz günahlarımı görməyi və qonşumu mühakimə etməməyi ver.",
+          "references": "Efrem Suriyalı, IV əsr",
+          "comment": "Efrem Suriyalının tövbə duası – kilsə tarixində ən məşhur dualardan biridir. Tövbəyə mane olan günahları və ona kömək edən fəzilətləri sadalayır. Rus şairi Puşkini “Səhra ataları və günahsız qadınlar” şerini yazmağa ruhlandırmışdır.",
+          "image": ""
+        },
+        {
+          "id": "rp4",
+          "subtitle": "Mənə yeni həyat ver",
+          "text": "Allahım, mən günahkara rəhm et.\nGöylərə göz qaldırmağa layiq deyiləm.\nAmma Sən bağışlayan Allahsan.\nMənin ləyaqətim yox – Sənin mərhəmətin var.\nMənin xidmətlərim yox – Sənin lütfün var.\nMənə yenidən başlamaq imkanı ver.\nMənə yeni həyat ver – mənim dağıtdığım yox,\nSənin bəxş etdiyin həyatı.",
+          "references": "Luka 18:13; Məzmur 37(38)",
+          "comment": "İsanın məsəlindəki vergiyığanın duasına əsaslanır. Vergiyığan heç bir dəlil gətirmədi – sadəcə rəhm istədi.",
+          "image": ""
+        },
+        {
+          "id": "rp5",
+          "subtitle": "Ürəyimi sındır ki, sağaltım",
+          "text": "Sındır, yandır və məni yeni et.\nMən düşmənin ələ keçirdiyi qala kimiyəm:\nSəni içəri buraxmağa çalışıram, amma bacarmıram.\nMəni zorla al.\nMən Səni sevmək və Sənin tərəfindən sevilmək istəyirəm,\namma mən Sənin düşməninlə nişanlıyam.\nMəni boşa, bu düyünü həll et,\nsındır, yandır.\nÇünki Sən məni əsir almayınca,\nmən heç vaxt azad olmayacağam.\nVə Sən məni əzməyincə,\nmən heç vaxt təmiz olmayacağam.",
+          "references": "Con Donn, “Müqəddəs sonet XIV”, təxm. 1609",
+          "comment": "Donn (1572–1631) – anglikyan keşişi və ən böyük metafizik şair. Bu sonet tövbənin ən radikal təsvirlərindən biridir: insan Allahdan güc tətbiq etməsini xahiş edir, çünki özü azad ola bilmir.",
+          "image": ""
+        },
+        {
+          "id": "new_1776017841214",
+          "subtitle": "Məni bağışla və rəhm et",
+          "text": "Hörmətli Rəbb, İsa Məsihin adı ilə bütün günahlarımı mənə bağışla, mən günahkaram və buna görə tövbə edirəm. Əgər bir dəfə də olsun oğurluğum olubsa – mən oğruyam, əgər bir dəfə də olsun yalan danışmışamsa – mən yalançıyam, əgər nifrət etmişəmsə – mən qatiləm, əgər hətta düşüncələrimdə aldadıbsamsa – mən zinakaram, bunların hamısı günahdır, mən bütün günahlarımı etiraf edir, onlara tövbə edir və məni bağışlamağını diləyirəm. Mən İsa Məsihi öz Rəbbim və Xilaskarım kimi qəbul edirəm, O mənim günahlarım üçün çarmıxda öldü və mənim bəraət qazanmağım üçün üçüncü gün dirildi. Məni Öz müqəddəs qanı ilə yu, təmizlə, müqəddəsləşdir, ailənə qəbul et, Müqəddəs Ruhunla vəftiz et, bütün həyatımı yönləndir ki, Sənin Kilsənə və əbədiyyətinə daxil olum. İsa Məsihin, Allahın Oğlunun adı ilə, amin!",
+          "references": "Tövbə duası",
+          "comment": "Günahı tərk edib Rəbbin ardınca getmək üçün tövbə duası",
+          "image": ""
+        },
+        {
+          "id": "rp6",
+          "subtitle": "Yetim qəlbə görə tövbə edirəm",
+          "text": "Ata, qorxudan, müstəqillikdən və Sənə inamsızlıqdan qaynaqlanan bütün hərəkətlərimə, düşüncələrimə və reaksiyalarıma görə tövbə edirəm. Yetim kimi yaşadığıma görə məni bağışla. Mənə Öz oğlun/qızın kimi yaşamağı öyrət.",
+          "references": "Romalılar 8:15; Ürək məktəbi",
+          "comment": "Yetimlik və oğulluq mövzusundan əsas dua.",
+          "image": ""
+        },
+        {
+          "id": "rp7",
+          "subtitle": "Yanlış inanclara görə tövbə edirəm",
+          "text": "Rəbbim, inandığım yanlış inanclara görə tövbə edirəm. Yalanı həqiqət kimi qəbul etdiyimə görə məni bağışla. Düşüncəmi azad et və mənə Öz həqiqətində yaşamağı öyrət.",
+          "references": "Ürək məktəbi, yanlış inanclar",
+          "comment": "Çox vacib dua – təfəkkürlə işləmə.",
+          "image": ""
+        },
+        {
+          "id": "rp8",
+          "subtitle": "Mühakimə etməyə görə tövbə edirəm",
+          "text": "Rəbbim, özümü və başqalarını mühakimə etməyə görə tövbə edirəm. Günahlandırma və ürəkdəki ağırlıq üçün məni bağışla. Mənə Sənin bəraətini qəbul etməyi və azadlıqda yaşamağı öyrət.",
+          "references": "Romalılar 8:1–2",
+          "comment": "Mühakimə ilə inandırma arasındakı fərqlə bağlıdır.",
+          "image": ""
+        },
+        {
+          "id": "new_1776077993412",
+          "subtitle": "Tövbə və təmizlənmə duası",
+          "text": "Rəbbim, Səmavi Padşah, Təsəlliverici, Həqiqət Ruhu, gəl və bizdə yaşa, bizi hər cür murdarlıqdan təmizlə və, ey Xeyirxah, canlarımızı xilas et. Gənclik günahlarımı və cahilliyimi yada salma, mərhəmətinə görə məni yaxşılığın xatirinə xatırla. Düşmənlərim mənə sevinməsinlər və deməsinlər: “Biz onu məğlub etdik və məhv etdik”. Amma Sən, Rəbbim, məni qoru və görünən və görünməyən düşmənlərimin hiylələrindən qurtar, məni xilas yoluna yönəlt.",
+          "references": "",
+          "comment": "IV–V əsr faris rahib Varlaamın duası, şahzadə Yoasafın müəllimi",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "heart-renewal",
+      "icon": "🌿",
+      "title": "Ürəyin təmizlənməsi və yenilənməsi duaları",
+      "color": "#2D6A4F",
+      "prayers": [
+        {
+          "id": "hl1",
+          "subtitle": "Ürəyimi sağalt",
+          "text": "Rəbb ürəyi sınmış olanlara yaxındır\nvə ruhu təvazökar olanları xilas edir.\n\nRəbbim, ürəyim sınıqdır.\nNə çəkdiyimi bilirsən.\nNə hiss etdiyimi bilirsən.\nMəni sağalt – müvəqqəti təsəllilə yox,\nəsl toxunuşla.\nSən ürəyi sınmışları sağaldır\nvə onların yaralarını sarıyırsan.",
+          "references": "Məzmur 33(34):19; Məzmur 146(147):3",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "hl2",
+          "subtitle": "Ağrını götür",
+          "text": "Maral axar sulara susadığı kimi,\ncanım da Sənə susayıb, ey Allah.\nCanım Allah, diri Allaha susayır.\nNə üçün məyus olursan, ey canım,\nvə nə üçün narahat olursan?\nAllaha ümid bağla – çünki mən yenə Onu həmd edəcəyəm.",
+          "references": "Məzmur 41(42):2–3,6",
+          "comment": "41-ci Məzmur – ruhu çaşqın olan, lakin ümid etməyə davam edən insanın duası.",
+          "image": ""
+        },
+        {
+          "id": "hl3",
+          "subtitle": "Narahatlığımı yatırt",
+          "text": "Bütün qayğılarınızı Ona yükləyin,\nçünki O sizin üçün qayğı çəkir.\n\nHeç nə üçün qayğı çəkməyin,\nancaq hər şeydə dua və yalvarışla təşəkkür edərək\nistəklərinizi Allaha bildirin.\nVə hər bir anlayışdan üstün olan Allahın sülhü\nürəklərinizi və fikirlərinizi Məsih İsada qoruyacaqdır.\n\nRəbbim, narahatlığımı Sənə verirəm.\nMən artıq onu özüm daşımaq istəmirəm.",
+          "references": "1 Peter 5:7; Filipililər 4:6–7",
+          "comment": "Narahatlıq haqqında iki əsas mətn. Həll yolu “narahat olmağı dayandır” yox, “Ona yüklə”dir.",
+          "image": ""
+        },
+        {
+          "id": "hl4",
+          "subtitle": "Daxilimə sülh ver",
+          "text": "Sən bizi Özün üçün yaratdın,\nvə qəlbimiz Səndə sakitləşənə qədər rahatlıq tapmaz.\n\nRəbbim, mənə bu rahatlığı ver.\nŞəraitin rahatlığı yox – Sənin varlığının rahatlığı.\nƏtrafda sükut yox – daxildə sülh.\nSən mənim rahatlığımsan.",
+          "references": "Avqustin, Etiraflar, I.1; Yəhya 14:27",
+          "comment": "Avqustinin “Etiraflar”ının məşhur başlanğıcı. İnsan narahatlığının ən dəqiq təsviri – və onun yeganə dərmanı.",
+          "image": ""
+        },
+        {
+          "id": "hl5",
+          "subtitle": "Heç nə səni narahat etməsin",
+          "text": "Heç nə səni narahat etməsin.\nHeç nə səni qorxutmasın.\nHər şey keçər.\nAllah dəyişməz.\nSəbr hər şeyə çatar.\nAllahı olan kimsəyə\nheç nə əskik olmaz.\nTək Allah – bəsdir.",
+          "references": "Teresa Avilalı (1515–1582)",
+          "comment": "Teresa Avilalının dua kitabçasında ölümündən sonra tapılmış əlfəcin. Teresa – ispan mistiki, karmelit ordeninin islahatçısı. Tarixdə ən sadə və güclü dualardan biri.",
+          "image": ""
+        },
+        {
+          "id": "hl6",
+          "subtitle": "Ürəyimi və təxəyyülümü təmizlə",
+          "text": "Müqəddəs Ruh, ürəyimin gözlərini təmizlə. Daxili görmə qabiliyyətimi bərpa et. Təxəyyülümü hər cür yalandan azad et və onu Öz işığınla doldur.",
+          "references": "Efeslilər 1:18; Ürək məktəbi",
+          "comment": "Daxili bərpa və qavrayışın təmizlənməsi duası.",
+          "image": ""
+        },
+        {
+          "id": "hl7",
+          "subtitle": "Yetim qəlbimi sağalt",
+          "text": "Rəbbim, Allahım, ürəyimi sağalt, məni Səni sevən Ata kimi tanımadığım yetim qəlbimə görə bağışla.\nYalana inanan və həqiqəti rədd edən daşlaşmış qəlbimə görə məni bağışla. Məni ürəyimdə küskünlük, paxıllıq, yalan saxladığıma, Sənin qeydsiz-şərtsiz məhəbbətini qəbul etmədiyimə görə bağışla. Ürəyimi sağalt və mənə yeni ürək ver – Sənin oğlunun/qızının ürəyini.",
+          "references": "Yəhya 14:18; Romalılar 8:15",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "hl8",
+          "subtitle": "Məni saxta bağlılıqlardan azad et",
+          "text": "Rəbbim, məni Səni əvəz edən hər şeydən azad et. Asılılıqlardan, saxta təsəllilərdən və qaçışdan. Mənə rahatlığı ancaq Səndə tapmağı ver.",
+          "references": "Ürək məktəbi",
+          "comment": "Çox güclü müasir dua.",
+          "image": ""
+        },
+        {
+          "id": "re1",
+          "subtitle": "Şərdən əl çəkirəm",
+          "text": "Rəbbim, mən şərdən bütün formalarında əl çəkirəm.\nHəyatıma buraxdığım şərdən.\nÖyrəşdiyim şərdən.\nMənə normal görünən şərdən.\n\nMən iblisə qarşı dururam – və o məndən qaçacaq.\nMən Allaha yaxınlaşıram – və Allah mənə yaxınlaşacaq.\n\nMəni Allahın bütün silahlarına bürü ki,\niblisin hiylələrinə qarşı dura bilim.",
+          "references": "Yaqub 4:7–8; Efeslilər 6:11",
+          "comment": "Əhd dili: “bu dünyanın şər qüvvələrini rədd edirsənmi?” (metodist vəftiz əhdi).",
+          "image": ""
+        },
+        {
+          "id": "re2",
+          "subtitle": "Yalanı və qaranlığı rədd edirəm",
+          "text": "Siz bir vaxtlar qaranlıq idiniz,\nindi isə Rəbbdə işıqsınız.\nİşıq övladları kimi davranın.\n\nRəbbim, mən yalanı rədd edirəm.\nDünyanın yalanını, özüm haqqında yalanı, düşmənin yalanını.\nMən həqiqəti seçirəm – hətta narahat olsa belə.\nMən işığı seçirəm – hətta çılpaqlaşdırsa belə.\nÇünki həqiqəti tanıyacaqsınız və həqiqət sizi azad edəcək.",
+          "references": "Efeslilər 5:8; Yəhya 8:32; 1 Yəhya 1:5–7",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "re3",
+          "subtitle": "Mənə hakim olan günahdan əl çəkirəm",
+          "text": "Bunu bilərək ki, köhnə varlığımız Onunla birlikdə çarmıxa çəkilib ki, günah bədəni aradan qaldırılsın və biz daha günaha qul olmayaq.\n\nRəbbim, mənə ağalıq edən günahdan əl çəkirəm.\nO, artıq mənim üzərimdə hakimiyyətə malik deyil.\nMən günah üçün ölüyəm, Allah üçün isə diriyəm.\nMəsih bizi azadlığa çağırdı –\nvə mən bu azadlığı qəbul edirəm.",
+          "references": "Romalılar 6:6–7; Qalatiyalılar 5:1",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "re4",
+          "subtitle": "Məsihi seçirəm",
+          "text": "Əgər Rəbbə qulluq etmək sizin xoşunuza gəlirsə –\nbu gün kimə qulluq edəcəyinizi seçin.\nMən isə və evim Rəbbə qulluq edəcəyik.\n\nRəbbim, mən Səni seçirəm.\nDünyanı yox, uğuru yox, insanların tərifini yox.\nSəni.\nBu mənim qərarımdır – şüurlu, könüllü.\nMən Məsihi seçirəm.",
+          "references": "Yeşua 24:15",
+          "comment": "Yeşuanın bütün xalqın qarşısındakı sözləri – iman qərarının modeli.",
+          "image": ""
+        },
+        {
+          "id": "re5",
+          "subtitle": "Rəbbim, mənə şərə qarşı durmaq üçün güc ver",
+          "text": "Allah sadiqdir, O sizin gücünüzdən artıq sınağa çəkilməyinizə izn verməz,\nlakin sınaqla birlikdə onun nəticəsini də verər ki, dözə biləsiniz.\n\nRəbbim, mən zəifəm.\nAmma Sən sadiqsən.\nMənə müqavimət göstərmək üçün güc ver.\nSınaq anında mənə çıxış yolu ver.\nMənə dayanmaq gücü ver – öz gücümlə yox, Sənin gücünlə.",
+          "references": "1 Korinflilər 10:13; Yaqub 4:7; 2 Saloniklilər 3:3",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "hs1",
+          "subtitle": "Məni Müqəddəs Ruhla doldur",
+          "text": "Ata, İsa vəd etdi:\n“Əgər siz pis olmağınıza baxmayaraq, övladlarınıza yaxşı bəxşişlər verməyi bilirsinizsə, Səmavi Ata Ondan diləyənlərə Müqəddəs Ruhu nə qədər çox verəcək!”\n\nMən diləyirəm. Məni Müqəddəs Ruhunla başqa dillərdə dua nişanəsi ilə vəftiz et.\nMəni Müqəddəs Ruhla doldur. Mənə vəd etdiyin gücü ver.\nMənim gücümü yox – Sənin gücünü. Müqəddəs Ruh, gəl, ürəyimi və dodaqlarımı doldur, İsa Məsihin adı ilə! Amin!",
+          "references": "Luka 11:13; Həvarilərin işləri 1:8; Həvarilərin işləri 2:1–4",
+          "comment": "İsa birbaşa öyrətdi: Atadan Ruhu diləyin. Bu cürət deyil – bu itaətdir.",
+          "image": ""
+        },
+        {
+          "id": "hs2",
+          "subtitle": "Mənə şəhadət etmək gücü ver",
+          "text": "Rəbbim, Sənin Kəlamında yazılıb: “Müqəddəs Ruh üzərinizə gələndə siz güc alacaqsınız; və Mənim şahidlərim olacaqsınız Yerusəlimdə, bütün Yəhudiyyə və Samariyada və hətta dünyanın ən ucqar yerinəcən.”\n\nRəbbim, mənə bu Müqəddəs Ruh gücünü ver.\nSöz fəsahəti yox – güc.\nDəlillər yox – şəhadət.\nMənə elə yaşamaq ver ki, həyatım Səndən danışsın.",
+          "references": "Həvarilərin işləri 1:8; Həvarilərin işləri 4:31; Mikeya 3:8",
+          "comment": "Ruhla vəftiz – ritual yox, həyat və şəhadət üçün gücdür.",
+          "image": ""
+        },
+        {
+          "id": "hs3",
+          "subtitle": "Mənə Sənin səsini eşitməyi öyrət",
+          "text": "Rəbbim, Sənin Kəlamında yazılıb, “Həqiqət Ruhu O gələndə, sizi bütün həqiqətə yönəldəcək”.\n\nMüqəddəs Ruh, mənə eşitməyi öyrət.\nDünyanın səs-küyünü yox – Sənin yumşaq səsini.\nMənim fikirlərimi yox – Sənin rəhbərliyini.\nMənə Allahın dərinliklərini aç.\nÇünki Ruh hər şeyi, hətta Allahın dərinliklərini də araşdırır.\nDanış, Rəbbim – qulun dinləyir.",
+          "references": "Yəhya 16:13; 1 Korinflilər 2:10; 1 Şamuel 3:10",
+          "comment": "Ruh bütün həqiqətə yönəldir və Allahın dərinliklərini açır.",
+          "image": ""
+        },
+        {
+          "id": "hs4",
+          "subtitle": "Məndə Öz bəhrəni yetişdir",
+          "text": "Rəbbim, Sənin Kəlamında yazılıb: “Ruhun bəhrəsi: məhəbbət, sevinc, sülh,\nsəbir, xeyirxahlıq, mərhəmət,\niman, həlimlik, nəfsə hakimlikdir.”\n\nMüqəddəs Ruh, məndə bu bəhrəni yetişdir.\nMənim səylərim yox – Sənin məndəki işin.\nMəni doldur – və bəhrə gələcək.\nMən çalışdığıma görə yox,\nSən məndə yaşadığına görə.",
+          "references": "Qalatiyalılar 5:22–23; Efeslilər 5:18–20",
+          "comment": "Ruhun bəhrəsi: məhəbbət, sevinc, sülh, səbir, xeyirxahlıq, mərhəmət, iman, həlimlik, nəfsə hakimlik.",
+          "image": ""
+        },
+        {
+          "id": "hs5",
+          "subtitle": "Ata ilə yaxınlıq Ruhu",
+          "text": "Allah Öz Oğlunun Ruhunu ürəklərimizə göndərdi və biz: “Abba, Ata!” deyə çağırırıq.\n\nMüqəddəs Ruh, Sən təkcə güc deyilsən.\nSən yaxınlıq Ruhusan.\nSən mənə Allahı – Ata çağırmaq hüququ verirsən.\nSən mənim ruhuma şəhadət edirsən ki,\nmən Allahın övladıyam.\nMənə bu yaxınlığı ver.\nMənə təkcə ağılla deyil, ürəklə bilmək ver –\nAllah mənim Atamdır.",
+          "references": "Qalatiyalılar 4:6; Romalılar 8:15–16",
+          "comment": "Ruh təkcə güc deyil, həm də münasibətdir. “Abba” – Ataya yaxınlıq ifadəsi.",
+          "image": ""
+        },
+        {
+          "id": "hs6",
+          "subtitle": "Mənə Ruhda dua etməyi öyrət",
+          "text": "Rəbbim, mən lazımınca dua etməyi bilmirəm.\nAmma Sən vəd etdin:\nRuh zəifliklərimizdə bizə kömək edir,\nçünki biz nə üçün necə dua edəcəyimizi bilmirik,\nancaq Ruhun Özü sözlə ifadə olunmayan ah-nalələrlə\nbizim üçün şəfaət edir.\n\nMüqəddəs Ruh, məndə dua et.\nMənim vasitəmlə dua et.\nMənim üçün dua et.\nSözlərimin çatışmadığı yerdə – mənim səsim ol.\nGücümün çatışmadığı yerdə – mənim gücüm ol.",
+          "references": "Romalılar 8:26; Endryu Murray, “Məsihlə dua məktəbində”, 1895",
+          "comment": "Murray (1828–1917) – Cənubi Afrika pastoru və yazıçısı, dua və Müqəddəs Ruh haqqında ən yaxşı müəlliflərdən biri. Onun “Məsihlə dua məktəbində” kitabı klassik olaraq qalır.",
+          "image": ""
+        },
+        {
+          "id": "hs7",
+          "subtitle": "Mənə danış, Rəbbim",
+          "text": "Rəbbim, ürəyimin gözlərini təmizlə. Mənə Sənin səsini eşitməyi öyrət. Mənə Səndən olanı ayırd etmək bacarığı ver. Mənə danış və dinləməyimə və qəbul etməyimə kömək et.",
+          "references": "Habaqquq 2:1–2; ",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "hs8",
+          "subtitle": "Mənə nə demək istəyirsən?",
+          "text": "Ata, mənə nə demək istəyirsən? Məni necə görürsən? Mənə qarşı nə hiss edirsən? Mənə Səni eşitməyi və Sənin məhəbbətini qəbul etməyi öyrət.",
+          "references": "",
+          "comment": "Allahla münasibəti inkişaf etdirmək üçün çox güclü praktik dua.",
+          "image": ""
+        },
+        {
+          "id": "hs9",
+          "subtitle": "Fikirlərimi təmizlə",
+          "text": "Müqəddəs Ruh, fikirlərimi təmizlə. Səndən olmayan hər şeyi götür. Düşüncəmi Sənin həqiqətin, işığın və sülhünlə doldur.",
+          "references": "Romalılar 12:2",
+          "comment": "Fikirləri ayırd etməyin praktik tətbiqi.",
+          "image": ""
+        },
+        {
+          "id": "for1",
+          "subtitle": "Bağışlamağa hazırlıq",
+          "text": "Səmavi Ata, sənin xeyirxahlığının və səbrinin zənginliyinə görə sənə şükür edirəm, bilirəm ki, sənin xeyirxahlığın məni tövbəyə gətirdi. Etiraf edirəm ki, mən başqalarına mənə inciklik edənlərə qarşı eyni səbr və xeyirxahlıq göstərmədim, əvəzində acılıq və küskünlük bəslədim. Yalvarıram ki, bu daxili müayinə zamanı sən mənə bağışlamadığım insanları xatırladasan ki, onları bağışlayım. Bunu İsanın adı ilə diləyirəm. Amin.",
+          "references": "Romalılar 2:4",
+          "comment": "Başqalarını bağışlamazdan əvvəl edilən dua. Allaha bağışlamalı olduğu insanları göstərməsini xahiş edir.",
+          "image": ""
+        },
+        {
+          "id": "for2",
+          "subtitle": "Başqalarını bağışlama aktı",
+          "text": "Sənə təşəkkür edirəm, İsa, mənim yerimdə öldüyünə görə ki, mən bağışlanım. İradə aktımla mən indi mənə inciklik edən və ya mənə qarşı günah işlədənləri bağışlamağı seçirəm.\n\nRəbbim, mən _________(kimi) __________(nəyə görə) bağışlamağı seçirəm (dəqiq olun).\n\nMənə borclu olduqları borcdan onları azad edirəm. Onları sənə, Allah, təhvil verirəm. Artıq borcun ödənilməsini tələb etməyəcəyəm. Bu günaha görə kədərlənməməyi və qurban kimi yaşamamağı seçirəm.\n\nRəbbim, inciklik və ağrıya qarşı nalayiq reaksiyalarıma görə məni bağışla. Mən bu insanları nalayiq hisslər və sözlərlə, acılıq və qəzəblə mühakimə etdim (dəqiq olun). İndi səndən nalayiq və günahkar reaksiyalarıma görə məni bağışlamağını diləyirəm: _______________________________ (Bu insanların sənə vurduğu ağrıya verdiyin nalayiq reaksiyaları ucadan söylə).\n\nMəni buna və ürəyimdə düşmənə mənə işgəncə vermək üçün qanuni haqq verən hər hansı digər günahkar, gizli şeylərə görə bağışla. Mən bu nalayiq və günahkar reaksiyalara və təcrübələrə görə tövbə etməyi seçirəm.\n\nSənə təşəkkür edirəm, İsa, mən bağışlandığım və sən məni azad etdiyin üçün. Səndən yalvarıram ki, gəl və ürəyimi sağaltmaq və məni dəyişdirmək üçün həyatımda güclü işlə.",
+          "references": "Matta 18:21–35; Mark 11:25",
+          "comment": "İradə ilə inciklik edənləri bağışladığımız və öz günahkar reaksiyalarımıza görə bağışlanma dilədiyimiz dua.",
+          "image": ""
+        },
+        {
+          "id": "for3",
+          "subtitle": "Özünü bağışlama",
+          "text": "Sənə təşəkkür edirəm, Ata, çarmıx və bütün günahlarımın bağışlanması üçün. Mən indi özümü __________________________(günah, cinayət) üçün bağışlamağı seçirəm (dəqiq olun). Artıq bu şeyləri öz həyatımın üzərində saxlamayacağam, əksinə, İsa Məsihin adı ilə onlardan azad olacağam.",
+          "references": "Romalılar 8:1,31",
+          "comment": "Özünü bağışlama – azadlığa və sağalmağa doğru əsas addım.",
+          "image": ""
+        },
+        {
+          "id": "for4",
+          "subtitle": "Mühakimələrdən, gözləntilərdən və andlardan əl çəkmə",
+          "text": "Müqəddəs Ruh, mənə göstər ki, hər hansı mühakimə, acılıq kökü gözləntiləri və ya daxili andlar etmişəmmi?\n\nOnları etdiyim üçün etiraf edir və tövbə edirəm.\n\nMənim bu mühakimələri, gözləntiləri və ya daxili andları etməyimə təsir edənləri bağışlayıram.\n\nSəndən yalvarıram, Allah, mühakimə, gözlənti və ya daxili and strukturlarını onları çarmıxa verərək dağıt.\n\nKöhnə nümunələri dəyişdir və yeni, ilahi nümunələri İsa Məsihin adı ilə gətir. Amin.",
+          "references": "Matta 7:1–2; Qalatiyalılar 6:7; Yaqub 5:12",
+          "comment": "Günahkar reaksiyalarımızla formalaşan acılıq köklərindən azad olma duası.",
+          "image": ""
+        },
+        {
+          "id": "fg1",
+          "subtitle": "Bağışlayıram",
+          "text": "Rəbbim, bağışlamaq qərarını verirəm. Mənə ağrı verənləri buraxıram. Bunu Sənə verirəm və azadlığı seçirəm.",
+          "references": "Matta 6:14–15",
+          "comment": "Sağalmanın əsas addımı.",
+          "image": ""
+        },
+        {
+          "id": "fg2",
+          "subtitle": "Mənə bağışlamağı öyrət",
+          "text": "Rəbbim, mən özüm bağışlaya bilmirəm. Mənə bağışlamaq gücü ver. Ağrı və incikliyi buraxmağa kömək et.",
+          "references": "Ürək məktəbi – bağışlama",
+          "comment": "Dərhal bağışlaya bilməyənlər üçün.",
+          "image": ""
+        },
+        {
+          "id": "gc1",
+          "subtitle": "Nəsil lənətlərinin dağıdılması",
+          "text": "Səmavi Ata, mən Xilaskarım və Rəbbim İsa Məsihin adı ilə Sənin hüzuruna gəlirəm.\nEtiraf edirəm ki, əcdadlarım və mən günah işlətdik və Sənin gözündə pislik etdik.\nOğlun İsanı mənim yerimə ölməyə, günahlarımın cəzasını ödəməyə və məni bütün lənətlərdən azad etməyə göndərdiyin üçün Sənə şükür edirəm. Sağalmağım üçün Onun yaralandığına görə təşəkkür edirəm.\nMən indi ata və ana nəsil xəttinin günahlarını etiraf etməyi və onlardan əl çəkməyi seçirəm.\n\n1. Ata / ana nəsil xəttimdəki bütün pis mədəni tərzləri və iştirakı etiraf edir, tövbə edir, əl çəkir və kəsirəm.\n2. Ata / ana nəsil xəttimdəki bütün dini məhdudiyyətləri və daralmaları – istər xristian məzhəbi və ya kilsəsi, istər başqa din, istərsə də kultlarda iştirak – etiraf edir, tövbə edir, əl çəkir və kəsirəm.\n3. Ata / ana nəsil xəttimdəki okkult qüvvələrlə və gizli qaranlıq işlərlə bütün iştirak və əlaqəni etiraf edir, tövbə edir, əl çəkir və kəsirəm.\n4. Ata / ana nəsil xəttimdəki bütün asılılıqları: alkoqol, nikotin, yemək və ağrıdan bütün saxta təsəlliləri etiraf edir, tövbə edir, əl çəkir və kəsirəm.\n5. Ata / ana nəsil xəttimdəki bütün cinsi günahları və problemləri – məlum və məlum olmayan, zinakarlıq, zina, obsesiyalar və pozğunluqlar – etiraf edir, tövbə edir, əl çəkir və kəsirəm.\n6. Ata / ana nəsil xəttimdəki bütün irsi xəstəlikləri və zəiflikləri etiraf edir, tövbə edir, əl çəkir və kəsirəm.\n7. Ata / ana nəsil xəttimdəki maliyyə problemlərini, yoxsulluğu, kasıblığı, tamahı etiraf edir, tövbə edir, əl çəkir və kəsirəm.\n8. Ata / ana nəsil xəttimdəki bütün ruhi xəstəlikləri, qeyri-ilahi düşüncələri və mənfi emosiyaları: narahatlıq, depressiya, fobiyalar və obsesiyalar, şizofreniya və maniako-depressiv vəziyyət, təkəbbür, qəzəb, özündənrazılıq, zorakılıq, qorxu, acılıq, inciklik və utanc, qeyri-ilahi hökmranlıq və nəzarət, qadın nifrəti və kişilərə nifrət – etiraf edir, tövbə edir, əl çəkir və kəsirəm.\n9. Ata / ana nəsil xəttimdəki bütün vaxtsız ölümləri: ana bətnində ölüm, erkən ölüm, qəfil və travmatik ölüm, intihar, qətl və müharibədə ölüm – etiraf edir, tövbə edir, əl çəkir və kəsirəm.\n10. Ata / ana nəsil xəttimdəki bütün digər nəsil günahlarını və lənətlərini: müharibənin nəticələri, ataların/anaların uşaqlara Allahın yollarını öyrətmədiyi boşanmanı – etiraf edir, tövbə edir, əl çəkir və kəsirəm.\n\nSəmavi Ata, mən İsanın adı ilə Sənin hüzuruna gəlir və ata / ana nəsil xəttimdəki bu günahlardan əl çəkirəm.\nAzadlığımı qəbul edirəm. İndi əcdadlarımı azad edirəm və olduğum kimi olmağıma görə onları daha günahlandırmayacağam.\nBu sahələrdə öz günahlarımı etiraf edir və məsuliyyət öz üzərimə götürürəm, xüsusilə bunlar həyat yoldaşıma və/yaxud ailəmə təsir etdiyi üçün... Öz günahlarıma görə tövbə edir və səndən məni bağışlamağını və İsanın qanı ilə təmizləməyini diləyirəm.\nSənə təşəkkür edirəm, Rəbbim İsa, təmizləndiyim üçün. Xahiş edirəm, məni sağalt, yenilə və Sənin yolunla apar. Amin.",
+          "references": "Çıxış 34:6–7; Qalatiyalılar 3:13; Yeşaya 53:4–6",
+          "comment": "Əcdad günahlarını kəsmək və nəsil lənətlərindən azad olma duası.",
+          "image": ""
+        },
+        {
+          "id": "gc2",
+          "subtitle": "Nəsil lənətlərindən azadlıq bəyannaməsi",
+          "text": "Burada və indi mən bütün əcdadlarımın günahlarını rədd edir və onlardan əl çəkirəm.\nQaranlığın hakimiyyətindən qurtarılıb Allahın sevimli Oğlunun padşahlığına keçirilmiş biri olaraq, mən əcdadlarımdan mənə keçə bilən bütün cin fəaliyyətlərini kəsirəm.\nİsa Məsihlə birlikdə çarmıxa çəkilmiş və dirilmiş və Onunla birlikdə göylərdə əyləşən biri olaraq, mən mənə və xidmətimə qarşı yönəlmiş bütün şeytani tapşırıqlardan əl çəkirəm və şeytanın və onun qulluqçularının mənim üzərimə qoyduğu hər bir lənəti ləğv edirəm.\nŞeytana və bütün qüvvələrinə elan edirəm ki, Məsih mənim üçün lənət oldu, mənim Xilaskarım və Əvəzedicimdir.",
+          "references": "Kolosselilər 1:13; Efeslilər 2:6",
+          "comment": "Tövbə duasından sonra Məsihdə azadlığını təsdiq etmə.",
+          "image": ""
+        },
+        {
+          "id": "del1",
+          "subtitle": "Azadlıqdan əvvəl ağalıq duası",
+          "text": "Rəbb İsa Məsih, mən inanıram ki, Sən mənim günahlarım üçün çarmıxda öldün və ölülər arasından dirildin. Sən məni Öz qanınla satın aldın və mən Sənə məxsusam. Sənə təşəkkür edirəm, İsa, tökülmüş qanına görə ki, məni hər günahdan təmizləyir. Mən Sənin üçün yaşamaq istəyirəm.\n\nMəni nəyin bağladığını, əzab verdiyini və murdarladığını, o cümlədən hər hansı natəmiz və ya pis ruhları bilirsən. Mən Öz Xilaskarım kimi Sənə gəlirəm.\n\nİndi mən bütün günahlarımı – məlum və məlum olmayanları etiraf edirəm. Mən bu günahlara qarışdığımı etiraf edirəm. Bu şeylərin Sənin üçün iyrənc olduğunu etiraf edirəm. Təvazökarlıqla bu sahədə günahlarıma görə bağışlanma diləyirəm.\n\nOnlara görə tövbə edirəm və Səndən məni bağışlamağını xahiş edirəm. Onların hamısından əl çəkirəm. Başqalarını, Sənin məni bağışlamağını istədiyim kimi bağışlayıram. İndi məni bağışla və qanınla təmizlə.\n\nDüşmənə yer verərək etdiyim hər şeyə görə tövbə edirəm. Səndən xahiş edirəm ki, məni hərəkətlərimin nəticəsi olan hər hansı cin təsirindən qurtarasan. Məni günahlarımdan təmizləməyini və bu qapını İsanın qiymətli Qanı ilə əbədi bağlamağını diləyirəm.\n\nİndi Sənə yalvarıram, Rəbb İsa. Məni qurtar və azadlığa burax. Mən şeytandan və bütün cinlərindən əl çəkirəm. Mən şeytandan azad olacağam və bütün natəmiz ruhlara İsa Məsihin adı ilə indi məni tərk etməyi əmr edirəm.\n\nRəbb, Səndən bunu İsa Məsihin adı ilə diləyir və təşəkkür edirəm. Amin.",
+          "references": "Yəhya 10:10; Efeslilər 1:7",
+          "comment": "Günahların etirafı, tövbə, bağışlama və cinlərə getmək əmri.",
+          "image": ""
+        },
+        {
+          "id": "del2",
+          "subtitle": "Müəyyən sahədə cinlərin qovulması",
+          "text": "Mən _____________________(günahı göstərin) edirəm və özümü və bu sahələrdə günah işlətməyimə təsir etmiş ola biləcək bütün insanları bağışlayıram.\n\nMən __________________ (günah(lar)ı adlandırın) ilə əlaqəli hər hansı natəmiz ruhlara, o cümlədən bütün natəmiz ruhlara yer verdiyimə görə tövbə edirəm.\n\nMən __________________ (həyatın bu sahəsi) üzərində səlahiyyət qəbul edirəm və Məsihin çarmıxda tamamlanmış işinə əsaslanaraq, bu tapşırıqda iştirak edən bütün demonlara, cinlərə, natəmiz ruhlara İsanın adı ilə indi məni tərk etməyi əmr edirəm.",
+          "references": "Luka 10:19; Yaqub 4:7",
+          "comment": "Müəyyən bir günah və ya travma ilə əlaqəli cinləri qovmaq üçün dua.",
+          "image": ""
+        },
+        {
+          "id": "del3",
+          "subtitle": "Müqəddəs Ruhla dolma",
+          "text": "Müqəddəs Ruh, mən Səni dəvət edirəm, gəl və hər hansı cinlərin olduğu həyatımın sahələrini doldur.\nSəndən yalvarıram ki, həyatımın bu sahələrini möhürləyəsən və Sənə qarşı həssas olmağa kömək edəsən ki, bu gün bağlanmış heç bir qapını yenidən açmayım.\nRəbb, yalvarıram ki, bu cinlərin vurduğu hər hansı ziyanı sağaldasan.\nMən imanımı Sənin satınalma gücünə qoyuram.\nMən Səni sevirəm, Rəbb. Amin.",
+          "references": "Efeslilər 5:18",
+          "comment": "Cinlər qovulduqdan sonra boşalmış yeri doldurması üçün Müqəddəs Ruhu dəvət etmək lazımdır.",
+          "image": ""
+        },
+        {
+          "id": "bc1",
+          "subtitle": "Sözlə lənətlərin dağıdılması",
+          "text": "Allah Ata, mən (insanları/özümü) mənə sözlə lənət oxuduqlarına, mənim haqqımda ___________ (sizə qarşı deyilmiş lənətləri göstərin) dediklərinə görə bağışlamağa qərar verirəm.\n\nRəbbim, bu lənətləri qəbul edərək, onlarla razılaşaraq və həyatımda onlara yer verərək mənə qarşı günah işlətdiyim üçün Səndən məni bağışlamağını xahiş edirəm.\n\nMən tökülmüş İsa Məsihin qanı və Onunla Yeni Əhd münasibətim əsasında həyatımdakı bu lənətlərin qanuni haqlarını və gücünü qırıram.\n\nMən bu lənətlərlə əlaqəli bütün mühakimələri və cinləri dayandırmaq üçün Çarmıxın gücündən istifadə etməyi seçirəm.\n\nMən bu sözlü lənətlərin nəticələrindən Allahın azadlığını qəbul edirəm.\n\nMən təsdiq edirəm ki, həyatımda lənətlər deyil, yalnız Allahın xeyir-duaları fəaldır.\n\nRəbbim, Sənin xeyir-dualarını qəbul edirəm. İsa Məsihin adı ilə. Amin.",
+          "references": "Süleymanın məsəlləri 18:21; Yeşaya 54:17; Qalatiyalılar 3:13",
+          "comment": "Başqaları və ya öz tərəfindən deyilmiş lənətlər bağışlama və İsanın qanı vasitəsilə gücünü itirir.",
+          "image": ""
+        },
+        {
+          "id": "pr1",
+          "subtitle": "Sənin hüzuruna daxil oluram",
+          "text": "Rəbbim, Sənin hüzuruna gəlirəm. Sənin qarşında dayanıram. Səni gözləyirəm. Məni Öz məhəbbətin, sülhün və varlığınla doldur.",
+          "references": "Məzmur 26:8; ",
+          "comment": "Allahın hüzuruna dalma duası.",
+          "image": ""
+        },
+        {
+          "id": "pr2",
+          "subtitle": "Məni Öz varlığınla doldur",
+          "text": "Rəbbim, məni Öz məhəbbətinlə doldur. Mənə sülh, sevinc və güc ver. Məni yenilə. Məni dəyiş. Mən özümü Sənə açıram.",
+          "references": "Məzmur 22:1–3",
+          "comment": "Allahın işini qəbul etmə duası.",
+          "image": ""
+        },
+        {
+          "id": "pr3",
+          "subtitle": "Səni gözləyirəm",
+          "text": "Rəbbim, mən Sənin qarşında dayanıram. Tələsmirəm. Səni gözləyirəm. Mənə danış. Məndə işlə.",
+          "references": "Məzmur 45:11",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "pr4",
+          "subtitle": "Məni Öz məhəbbətinlə doldur",
+          "text": "Rəbbim, məhəbbətini ürəyimə tök. Məni sülh, sevinc və güclə doldur. Məni daxildən yenilə.",
+          "references": "Romalılar 5:5",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "rl1",
+          "subtitle": "Səninlə olmaq istəyirəm",
+          "text": "Rəbbim, mən sadəcə danışmaq istəmirəm – Səninlə olmaq istəyirəm. Mənə Sənin hüzurunda oturmağı öyrət. Mənə Sənin yanında olmağı öyrət.",
+          "references": "Məzmur 45:11",
+          "comment": "Hərəkətlərdən münasibətə keçid duası.",
+          "image": ""
+        },
+        {
+          "id": "fr1",
+          "subtitle": "Məni mənəvi bağlardan azad et",
+          "text": "Rəbbim, məni həyatımdakı bütün bağlardan və qalalardan azad et. Məni əsir saxlayan hər şeyi dağıt. Məni Öz azadlığına apar.",
+          "references": "2 Korinflilər 10:4–5",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "fr2",
+          "subtitle": "Şərə qapıları bağla",
+          "text": "Rəbbim, həyatıma şərin girdiyi qapıları mənə göstər. Mən onları Sənin qarşında bağlayıram. Məni təmizlə və qoru.",
+          "references": "Ürək məktəbi – “dörd qapı”",
+          "comment": "Çox praktik dua.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "confession",
+      "icon": "📜",
+      "title": "Etiraf duaları",
+      "color": "#7B3F00",
+      "prayers": [
+        {
+          "id": "cf1",
+          "subtitle": "Təkəbbür etirafı",
+          "text": "Rəbbim, Sənin qarşında etiraf edirəm:\nürəyim təkəbbürlə dolu idi.\nÖzümü başqalarından üstün tuturdum.\nEtibar etmək əvəzinə nəzarət etmək istəyirdim.\nSənin yox, insanların tərifini axtarırdım.\nMəni təvazökarlığa gətir – alçalma ilə yox, həqiqətlə.\nMənə göstər ki, Sənsiz mən kiməm.\nVə mənə təvazökarlıqda yaşamaq lütfünü ver.",
+          "references": "Yaqub 4:6; 1 Peter 5:5; Süleymanın məsəlləri 16:18",
+          "comment": "“Allah təkəbbürlülərə qarşı durur, təvazökarlara isə lütf verir”.",
+          "image": ""
+        },
+        {
+          "id": "cf2",
+          "subtitle": "Qorxu etirafı",
+          "text": "Rəbbim, etiraf edirəm:\nqorxu mənim həyatımı idarə edirdi.\nİnsanlardan qorxu, gələcəkdən qorxu,\nnəzarəti itirmək qorxusu.\nMən Sənə güvənmirdim – narahatlığıma güvənirdim.\nMəni bağışla.\nMənə qorxaqlıq ruhunu deyil,\ngüc, məhəbbət və sağlam düşüncə ruhunu ver.",
+          "references": "2 Timotey 1:7; Yeşaya 41:10",
+          "comment": "Qorxu çox vaxt gizli imansızlıqdır. Qorxunu etiraf etmək güvənməyin başlanğıcıdır.",
+          "image": ""
+        },
+        {
+          "id": "cf3",
+          "subtitle": "Ürəyin natəmizliyinin etirafı",
+          "text": "Rəbbim, Sən mənim ürəyimi görürsən.\nFikirlərimi və istəklərimi bilirsən – hətta insanlardan gizlətdiklərimi də.\nÜrəyim natəmizdir.\nMənim niyyətlərim həmişə təmiz deyil.\nMəni daxildən təmizlə.\nMəndə təmiz ürək yarat.\nÇünki ürəyi təmiz olanlar nə bəxtiyardır – onlar Allahı görəcəklər.",
+          "references": "Məzmur 50(51):12; Matta 5:8",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "cf4",
+          "subtitle": "Qəzəb və əsəbilik etirafı",
+          "text": "Rəbbim, Sənin qarşında etiraf edirəm:\nmən qəzəbli və əsəbi idim.\nSevdiklərimi sözlə yaraladım.\nHirslənməyə icazə verdim.\nMəni bağışla.\nMənə qəzəbdə yox, dinləməkdə tez olmağı öyrət.\nMənə Öz səbrini ver.",
+          "references": "Efeslilər 4:26–27,31; Yaqub 1:19–20",
+          "comment": "“Hər bir insan dinləməkdə tez, sözdə yavaş, qəzəbdə yavaş olsun”.",
+          "image": ""
+        },
+        {
+          "id": "cf5",
+          "subtitle": "Bağışlamama etirafı",
+          "text": "Rəbbim, etiraf edirəm: ürəyimdə bağışlamama var.\nKüskünlük saxlayıram.\nMənə edilən pisliyi xatırlayıram.\nVə bu inciklik məni zəhərləyir.\nMənə buraxmağa kömək et.\nOnların layiq olduğuna görə yox –\nçünki Sən məni bağışladın.\nSən məni bağışladığın kimi – mənə də başqalarını bağışlamağı ver.",
+          "references": "Matta 6:14–15; Matta 18:21–22; Kolosselilər 3:13",
+          "comment": "İsa bizim bağışlanmamızı başqalarını bağışlamağa hazır olmağımıza bağladı.",
+          "image": ""
+        },
+        {
+          "id": "cf6",
+          "subtitle": "Yalan və ikiüzlü həyat etirafı",
+          "text": "Rəbbim, mən ikiüzlü həyat yaşadım.\nAdamların içində bir, daxildə başqa cür idim.\nDüşündüyümü demirdim.\nHəqiqəti gizlədirdim.\nMənə yalanı bağışla – böyüyünü də, kiçiyini də.\nMənə həqiqətdə yaşamağı ver.\nÇünki Sən həqiqət Allahısan,\nvə yalan içində gəzmək Sənsiz gəzməkdir.",
+          "references": "Efeslilər 4:25; Süleymanın məsəlləri 12:22",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "cf7",
+          "subtitle": "Mənəvi tənbəllik etirafı",
+          "text": "Rəbbim, mən mənəvi həyatda tənbəl idim.\nBacardığım halda Səni axtarmadım.\nLazım olanda dua etmədim.\nSən danışanda Sənin Kəlamını oxumadım.\nNə isti, nə soyuq – ilıq idim.\nMəni oyat.\nMənə Sənin üçün qeyrət ver.\nGün hələ varkən yuxuya getməyimə izn vermə.",
+          "references": "Vəhy 3:15–16; İbranilər 6:11–12",
+          "comment": "“Nə isti, nə soyuq – ilıqsan” – Laodikiyadakı kilsəyə müraciət.",
+          "image": ""
+        },
+        {
+          "id": "cf8",
+          "subtitle": "Asılılıq və günaha qulluq etirafı",
+          "text": "Rəbbim, mən özüm azad ola bilmirəm.\nNifrət etdiyimi – onu edirəm.\nİstədiyimi – onu etmirəm.\nGünah məndən güclü oldu.\nVərdişlər, asılılıqlar, əsarət –\nmən bu zəncirləri öz gücümlə qıra bilmirəm.\nAmma Sən qıra bilərsən.\nƏgər Oğul sizi azad edərsə – həqiqətən azad olarsınız.\nMəni azad et.",
+          "references": "Romalılar 7:15–25; Qalatiyalılar 5:1; Yəhya 8:36",
+          "comment": "Həvari Pavelin sözlərinin şərhi – Müqəddəs Kitabda günahla mübarizənin ən dürüst təsviri.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "mercy",
+      "icon": "🤲",
+      "title": "Rəhm və qəbul duaları",
+      "color": "#6B5B95",
+      "prayers": [
+        {
+          "id": "mc1",
+          "subtitle": "Mənə rəhm et",
+          "text": "Dərinliklərdən Sənə səsləyirəm, Rəbbim!\nRəbbim, səsimi eşit.\nƏgər Sən günahları fərq etsən – kim dözə bilər?\nAmma Sənin bağışlaman var\nki, Səndən qorxsunlar.\nCanım Rəbbi gözləyir,\nkeşikçilərin səhəri gözləməsindən daha çox.",
+          "references": "Məzmur 129(130):1–6",
+          "comment": "129-cu Məzmur – dərinlikdən fəryad. Rəhm haqqında ən dürüst dualardan biridir.",
+          "image": ""
+        },
+        {
+          "id": "mc2",
+          "subtitle": "Məni rədd etmə",
+          "text": "Ata, mən göyə və Sənin qarşında günah işlətdim.\nMən artıq Sənin övladın adlanmağa layiq deyiləm.\nAmma qalxır və Sənə gedirəm.\nLayiq olan kimi yox –\nSənin mərhəmətinə ümid edən kimi.\nMəni qəbul et – mənim xidmətlərimə görə yox,\nSənin məhəbbətinə görə.",
+          "references": "Luka 15:18–19",
+          "comment": "Azğın oğulun sözləri – Ataya qayıdışın nümunəsi.",
+          "image": ""
+        },
+        {
+          "id": "mc3",
+          "subtitle": "Mənə xeyirxah ol",
+          "text": "Rəbbim, mən Sənin bütün mərhəmətlərinə\nvə mənə göstərdiyin bütün sadiqliyinə layiq deyiləm.\nMən Sənin yanında heç kiməm.\nAmma Sən sadiq Allahsan.\nSən Öz vədlərindən dönmürsən.\nMənə xeyirxah ol – mən yaxşı olduğuma görə yox,\nçünki Sən xeyirxahsın.",
+          "references": "Yaradılış 32:10; Məzmur 102(103)",
+          "comment": "Yaqubun duası – bütün həyatı boyu hiylə işlədən, amma sonda etiraf edən insan: onun bütün malı Allahdandır.",
+          "image": ""
+        },
+        {
+          "id": "mc4",
+          "subtitle": "Məni qəbul et",
+          "text": "Rəbbim, Sənə təşəkkür et, canım,\nvə Onun bütün nemətlərini unutma.\nO, bütün təqsirlərini bağışlayır,\nbütün xəstəliklərini sağaldır.\nRəbb mərhəmətli və lütfkardır,\nhəlim və çox mərhəmətlidir.\nO, günahlarımıza görə bizə rəftar etmədi\nvə təqsirlərimizə görə bizə cəza vermədi.\nAta övladlarına rəhm etdiyi kimi,\nRəbb də Özündən qorxanlara rəhm edir.\n\nAta, məni qəbul et – ata oğlunu qəbul etdiyi kimi.",
+          "references": "Məzmur 102(103):2–3,8,10,13",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "mc5",
+          "subtitle": "İncikliklərdən azad ol",
+          "text": "Rəbbim, mən bağışlamağı seçirəm.\nMənə asan olduğuna görə yox.\nOnların layiq olduğuna görə yox.\nOna görə ki, Sən məni birinci bağışladın.\nSən bağışladığın kimi – mənə də bağışlamağı ver.\nÜrəyimi inciklik zəhərindən azad et.\nMənə azad yaşamağı ver.",
+          "references": "Kolosselilər 3:13; Matta 6:14–15",
+          "comment": "Bağışlama – qəbula və mərhəmətə gedən yoldur.",
+          "image": ""
+        },
+        {
+          "id": "new_1776077436220",
+          "subtitle": "Rəbb İsa Məsih, Allahın Oğlu, mən günahkara rəhm et",
+          "text": "Rəbb İsa Məsih, Allahın Oğlu, mən günahkara rəhm et",
+          "references": "Serafim Sarovskinin duası",
+          "comment": "Serafim Sarovski (1754–1833). Daş üzərində duraraq min gün dua edən ən hörmətli rus müqəddəslərindən biri. Onun əsas işi İsa duası idi, onun təliminə görə bu, “əbədi həyat və xoşbəxtlik üçün zəruri şərt” idi.",
+          "image": ""
+        },
+        {
+          "id": "new_1776077504529",
+          "subtitle": "Müqəddəs Üçlük, bizə rəhm et",
+          "text": "Müqəddəs Üçlük, bizə rəhm et;\nRəbbim, günahlarımızı təmizlə;\nAğamız, təqsirlərimizi bağışla;\nMüqəddəs, zəifliklərimizi ziyarət et və sağalt, Öz adının xatirinə",
+          "references": "Sergey Radonejskinin duası",
+          "comment": "Möhtərəm Sergey Radonejski (təxm. 1321–1391). Böyük rus zahidi, Üçlük-Sergi Lavrasının qurucusu və Rus torpağının iqumeni. Müqəddəs Üçlüyə bu dua onun dua qaydasının və Üçlüyün adı ilə müqəddəsləşdirilmiş monastırının həyatının ayrılmaz hissəsi idi.",
+          "image": ""
+        },
+        {
+          "id": "new_1776077748930",
+          "subtitle": "Yatmazdan əvvəl rəhm duası",
+          "text": "Ey insansevər Rəbb, doğrudanmı bu yataq mənə qəbir olacaq? Yoxsa Sən mənim bədbəxt canımı gələn günlə işıqlandıracaqsan? Budur, qəbir mənə hazırdır, budur ölüm qarşımda dayanır. Sənin məhkəməndən, Rəbbim, və sonsuz əzabdan qorxuram, amma şərdən əl çəkmirəm. Daim Rəbb Allahımı qəzəbləndirirəm.\n\nBilirəm, Rəbbim, ki, mən Sənin insansevərliyinə layiq deyiləm, ancaq hər cür məhkumiyyət və əzaba layiqəm. Amma, Rəbbim, istəsəm də, istəməsəm də – məni xilas et! Əgər salehi xilas etsən – bu böyük iş deyil; əgər pak olana rəhm etsən – bunda təəccüblü bir şey yoxdur. Amma məndə, günahkarda, Öz mərhəmətinin əzəmətini göstər: məndə Öz insansevərliyini göstər ki, mənim pisliyim Sənin danışılmaz xeyirxahlığın və mərhəmətin tərəfindən məğlub olaraq qalib gəlməsin. Və mənimlə Özün bildiyin kimi rəftar et.\n\nGöz yaşlarımı qəbul et, Rəbbim, quldurun, fahişə qadının və kənaniyalı qadının göz yaşlarını qəbul etdiyin kimi. Mənə Öz sevincli səsini eşitdirməyə izn ver, çünki Sən qulunla məhkəməyə çıxmayacaqsan – çünki bədən murdarlığından heç kim Sənin qarşında təmiz deyil, hətta mələk belə, ancaq Sən təksən, Rəbbim, günahsız. Amin.",
+          "references": "",
+          "comment": "Yəhənnə Dəməşqli (təxm. 675–753) Dəməşqdə (müasir Suriya) anadan olub yaşamış, xəlifənin sarayında xidmət etmişdir. Onun yatmazdan əvvəlki təsirli duası əbədiyyət qarşısında təvazökarlıqla doludur.",
+          "image": ""
+        },
+        {
+          "id": "new_1776077915315",
+          "subtitle": "Əzablarda Allaha təvəkkül duası",
+          "text": "«Qüdrətlər Rəbbi Allah, bütün ürəkləri ilə Sənə yalvaran günahkar və layiqsiz qullarına nəzər sal: bizi eşit, Rəbbim, və rəhm et. Çünki Sən bizim Allahımızsan və Ataya, Oğula və Müqəddəs Ruha indi və həmişə və əbədi əsrlər boyu izzət göndəririk. Amin.»",
+          "references": "",
+          "comment": "Şəhid Sadok, Fars yepiskopu (IV əsr), Farsda yepiskop olmuş və II Şapur padşahı dövründə şəhid olmuşdur. Onun duası əzablarda Allaha təvəkkülün nümunəsidir.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "icon": "🛟",
+      "title": "Kömək və ehtiyac duaları",
+      "color": "#2E86AB",
+      "prayers": [
+        {
+          "id": "hp1",
+          "subtitle": "Çətinlikdə mənə kömək et",
+          "text": "Gözlərimi dağlara qaldırıram – köməyim haradan gələcək?\nKöməyim göyləri və yeri yaradan Rəbdəndir.\n\nRəbbim, mən çətinlik içindəyəm.\nÇıxış yolu görmürəm.\nAmma Sən hər şeyi görən Allahsan.\nTələs, ey Allah, məni qurtarmağa.\nKöməyimə tələs.\nGecikmə, Allahım.",
+          "references": "Məzmur 120(121):1–2; Məzmur 69(70):2",
+          "comment": "120-ci Məzmur – bütün mədəniyyətlər üçün universal kömək duası. 69-cu Məzmur – təcili yardım fəryadı.",
+          "image": ""
+        },
+        {
+          "id": "hp2",
+          "subtitle": "Məni tərk etmə",
+          "text": "Allahımız, biz nə edəcəyimizi bilmirik,\namma gözlərimiz Sənə yönəlib.\nBizim üzərimizə gələn bu fəlakətə qarşı gücümüz yoxdur.\nAmma biz bilirik: Sən Allahsan.\nBizi tərk etmə.\nBizdən uzaqlaşma.\nBizim üçün vuruş – çünki döyüş bizim yox, Sənindir.",
+          "references": "2 Salnamələr 20:12",
+          "comment": "Padşah Yehoşafatın duası – düşmən səndən güclü olanda və yeganə edə biləcəyin şey gözlərini Allaha çevirməkdir.",
+          "image": ""
+        },
+        {
+          "id": "hp3",
+          "subtitle": "Məni qoru",
+          "text": "Rəbbim, mən Sənin bütün mərhəmətlərinə\nvə mənə göstərdiyin bütün sadiqliyinə layiq deyiləm.\nMən qorxuram.\nAmma Sən vəd etdin: Mən səninlə olacağam.\nMəni qurtar.\nMənim layiq olduğuma görə yox – çünki Sən sadiqsən.",
+          "references": "Yaradılış 32:9–12",
+          "comment": "Yaqubun Esavla görüş öncəsi duası. Dua modeli: qorxu + Allaha Onun vədini xatırlatma.",
+          "image": ""
+        },
+        {
+          "id": "hp4",
+          "subtitle": "Çıxış yolu ver",
+          "text": "Rəbbim, mən çıxılmaz vəziyyətdəyəm.\nÇıxış yolu görmürəm.\nAmma Sən heç kimin bağlaya bilmədiyi qapıları açan Allahsan.\nSən İsraili dənizdən keçirdin.\nSən qayadan su verdin.\nSən qeyri-mümkünü etdin – indi də et.\nMənə görmədiyim çıxış yolunu ver.",
+          "references": "Vəhy 3:8; Çıxış 14:21–22; 1 Korinflilər 10:13",
+          "comment": "“Allah sadiqdir, O sizi gücünüzdən artıq sınağa çəkilməyinizə izn verməz, lakin sınaqla birlikdə onun nəticəsini də verər”.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "protection",
+      "icon": "🛡",
+      "title": "Qorunma və xilas olma duaları",
+      "color": "#556B2F",
+      "prayers": [
+        {
+          "id": "pt1",
+          "subtitle": "Məni şərdən qoru",
+          "text": "Uca Rəbb, Sənin kölgəndə yaşamaq və Sənin pənahında dincəlmək istəyirəm.\nSən mənim sığınacağım və qorumamsan, Allahım, Ona güvənirəm.\n\nMəni ovçu torundan və dağıdıcı vəbadan qurtar.\nMəni tüklərinlə kölgələ, qanadlarının altında qorunacağam.\nSənin həqiqətin qalxanım və sipərim olsun.\n\nGecə dəhşətlərindən,\ngündüz uçan oxdan,\nqaranlıqda gəzən vəbadan\nvə günorta viran edən zərərli bəladan qorxmayım.\n\nƏtrafa minlərlə düşsə də,\nvə sağıma on minlərlə düşsə də,\nmənə pislik yaxınlaşmasın.\nMəni qoru, Rəbbim,\nvə mənə qorxu deyil, Sənin sadiqliyini və xilasını görməyi ver.\n\nSən, Rəbbim, ümidimsən.\nSəni, Uca Allahı, sığınacağım seçirəm.\nMənə pislik üz verməsin,\nvə bəla mənzilimə yaxınlaşmasın.\n\nÖz mələklərinə mənim barəmdə əmr et,\nqoysunlar məni bütün yollarımda qorusunlar.\nƏllərində daşısınlar ki,\nayağım daşa dəyib sürüşməsin.\nMənə Öz gücünlə hər bir pisliyə basmaq\nvə mənə qarşı qalxan hər şeyə qalib gəlmək imkanı ver.\n\nRəbbim, mən Səni sevirəm və Sənin adını çağırıram.\nBuna görə də məni qurtar və qoru.\nSənə səsləyəndə məni eşit.\nMənimlə kədərdə ol,\nməni qurtar və üzərimdə mərhəmətini izzətləndir.\n\nMəni ömrün uzunluğu ilə doydur\nvə mənə Öz xilasını göstər.\nAmin.",
+          "references": "Məzmur 90(91):1–5",
+          "comment": "90-cı Məzmur – Müqəddəs Kitabın əsas qoruyucu mətni.",
+          "image": ""
+        },
+        {
+          "id": "pt2",
+          "subtitle": "Qorxudan qurtar",
+          "text": "Rəbb mənim işığım və xilasımdır:\nmən kimdən qorxum?\nRəbb həyatımın qalasıdır:\nmən kimdən çəkinim?\n\nRəbbim, mən qorxuram.\nAmma Sən mənim qalamsan.\nQorxumu götür.\nNarahatlıq əvəzinə mənə iman\nvə təlaş əvəzinə sülh ver.",
+          "references": "Məzmur 26(27):1",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "pt3",
+          "subtitle": "Həyatımı qoru",
+          "text": "Gözlərimi dağlara qaldırıram –\nköşəyim haradan gələcək?\nKöməyim göyləri və yeri yaradan Rəbdəndir.\nO, ayağımın sürüşməsinə izn verməz,\nməni qoruyan O, mürgüləməz.\nİsraili qoruyan nə mürgülər, nə də yatar.\nRəbb mənim qoruyucumdur;\nRəbb sağ əlimdə kölgəmdir.\nGündüz günəş mənə ziyan vurmaz,\nnə də gecə ay.\nRəbb məni hər cür şərdən qoruyar;\nRəbb canımı qoruyar.\nRəbb mənim çıxışımı və girişimi qoruyacaq\nbundan sonra və əbədi.",
+          "references": "Məzmur 120(121)",
+          "comment": "120-ci Məzmur – tam. Səyyahın duası. Allah gündüz və gecə, çıxışda və girişdə qoruyur.",
+          "image": ""
+        },
+        {
+          "id": "pt4",
+          "subtitle": "Sığınacağım ol",
+          "text": "Rəbb mənim qayam, qalam və xilaskarımdır,\nAllahım – qayam;\nOna güvənirəm;\nqalxanım və xilasımın buynuzu,\nhasarımdır.\nTərifəlayiq Rəbbi çağıraram\nvə düşmənlərimdən xilas olaram.",
+          "references": "Məzmur 17(18):3–4",
+          "comment": "17-ci Məzmur – Davud bütün döyüşlərdən sonra. Allah – abstraksiya deyil, real qorunmadır.",
+          "image": ""
+        },
+        {
+          "id": "new_1776078753500",
+          "subtitle": "Yolda qorunma duası",
+          "text": "Hörmətli Rəbb, məni, ailəmi və evimi hər cür şərdən qoru, düşmənin mənə qarşı qurduğu bütün planları dağıt. Öz keşikçini, hasarını, qorumanı qoy. Məni qəzalardan, fəlakətlərdən, yıxılmalardan, dağıntılardan, toqquşmalardan, zəlzələlərdən, pis və hiyləgər insanlardan, insan təhlükələrindən və müxtəlif bəlalardan qoru, heç bir pisliyin mənə toxunmasına izn vermə, İsa Məsihin adı ilə, amin!",
+          "references": "",
+          "comment": "Pastorun duası",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "guidance",
+      "icon": "🧭",
+      "title": "Rəhbərlik və hikmət duaları",
+      "color": "#3D5A80",
+      "prayers": [
+        {
+          "id": "gd2",
+          "subtitle": "Doğru qərar ver",
+          "text": "Rəbbim, Allahım!\nMən balaca bir uşağam, nə çıxmağı, nə də girməyi bilirəm.\nBuna görə quluna ağıllı bir ürək ver ki,\nxeyirlə şəri ayırd edə bilim.",
+          "references": "1 Padşahlar 3:7–9",
+          "comment": "Süleymanın hikmət duası. Allah bu istəyə qəzəblənmədi – sevindi.",
+          "image": ""
+        },
+        {
+          "id": "gd3",
+          "subtitle": "Mənə yaşamağı öyrət",
+          "text": "Mənə Öz əmrlərinin yolunu anlamaq ver,\nSənin möcüzələrin haqqında düşünəcəyəm.\nAyaqlarımı Sənin Kəlamında sabit qoy\nvə heç bir təqsirin mənə hakim olmasına izn vermə.\nMənə getməli olduğum yolu göstər,\nçünki Sənə canımı qaldırıram.\nMənə Sənin iradəni yerinə yetirməyi öyrət,\nçünki Sən mənim Allahımsan;\nSənin yaxşı Ruhun məni doğruluq diyarına aparsın.",
+          "references": "Məzmur 118(119):27,133; Məzmur 142(143):8,10",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "gd4",
+          "subtitle": "Məni apar",
+          "text": "Məni apar, ey xeyirxah İşıq, ətrafımdakı qaranlıq arasında,\nməni apar.\nGecə qaranlıqdır, mən evdən uzağam – məni apar.\nAddımlarımı yönəlt;\nuzaq yolu görməyə ehtiyacım yox –\nmənə bir addım kifayətdir.",
+          "references": "Con Henri Nyumen, “Lead, Kindly Light”, 1833",
+          "comment": "Con Nyumenin Aralıq dənizində xəstə halda gəmidə yazdığı dua. Naməlumluqda təvəkkül ilahisi oldu.",
+          "image": ""
+        },
+        {
+          "id": "gd5",
+          "subtitle": "Hara getdiyimi bilmirəm",
+          "text": "Rəbbim, Allahım, hara getdiyim barədə heç bir fikrim yoxdur.\nQarşımdakı yolu görmürəm.\nOnun harada bitəcəyini dəqiq bilə bilmərəm.\nHətta özümü də həqiqətən tanımıram,\nvə mənə elə gəlir ki, Sənin iradənə əməl edirəm,\nbu, həqiqətən də belə etdiyim demək deyil.\nAmma inanıram ki, Sənə yaramaq istəyinin özü\nartıq Sənə xoş gəlir.\nVə ümid edirəm ki, bu istək etdiyim hər şeydə vardır.\nÜmid edirəm ki, bu istək olmadan heç vaxt bir şey etmərəm.\nVə bilirəm: əgər belə etsəm,\nSən məni doğru yolla aparacaqsan,\nherçi mən onun haqqında heç nə bilməyə bilərəm.\nBuna görə də həmişə Sənə güvənəcəyəm,\nhətta itdiyimi və ölüm kölgəsində olduğumu zənn etsəm belə.\nQorxmayacağam, çünki Sən həmişə mənimləsən,\nvə Sən məni heç vaxt təhlükə qarşısında tək qoymayacaqsan.",
+          "references": "Tomas Merton, “Tənhalıqda düşüncələr”, 1958",
+          "comment": "Mertonun (1915–1968) duası – trappist rahib, XX əsrin ən nüfuzlu mənəvi yazıçılarından biri. Bu dua “hər kəsin edə biləcəyi dua” adlanır. Boşanmalarda, asılılıqlarda, xəstəliklərdə insanları xilas edib.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "thanks",
+      "icon": "🙌",
+      "title": "Şükür duaları",
+      "color": "#E07A5F",
+      "prayers": [
+        {
+          "id": "th1",
+          "subtitle": "Həyat üçün təşəkkür edirəm",
+          "text": "Rəbbim, Sənə təşəkkür et, canım,\nvə daxilimdəki hər şey – Onun müqəddəs adına.\nRəbbim, Sənə təşəkkür et, canım,\nvə Onun bütün nemətlərini unutma.\nO, bütün təqsirlərini bağışlayır,\nbütün xəstəliklərini sağaldır,\nhəyatını məhv olmaqdan qurtarır,\nsəni mərhəmət və lütflə taclandırır.",
+          "references": "Məzmur 102(103):1–4",
+          "comment": "102-ci Məzmur – ən güclü şükür dualarından biridir. Allaha şükür etmək üçün səbəblərin tam siyahısı.",
+          "image": ""
+        },
+        {
+          "id": "th2",
+          "subtitle": "Köməyə görə təşəkkür edirəm",
+          "text": "Sənə təşəkkür edirəm, Rəbbim, kömək və mərhəmətə görə!\nEy bütün xalqlar, Rəbbi tərifləyin,\nEy bütün qövmlər, Ona həmd edin;\nçünki Onun mənə mərhəməti böyükdür\nvə Rəbbin həqiqəti əbədidir.\nHaleluya!",
+          "references": "Məzmur 116(117)",
+          "comment": "Ən qısa məzmur – və eyni zamanda ən universal. İki sətir, amma hamısı içindədir.",
+          "image": ""
+        },
+        {
+          "id": "th4",
+          "subtitle": "Dua edilən üçün təşəkkür edirəm",
+          "text": "Sənə tərif edirəm, Ata, göylərin və yerin Rəbbi,\nki, bunu müdrik və ağıllılardan gizlətdin\ndə kiçiklərə açdın.\nBəli, Ata! Çünki Sənin xoş məramın belə idi.\n\nSənə təşəkkür edirəm – hər şeyi başa düşdüyümə görə yox,\nçünki Sən cavab verdin.\nEşitdin. İşlədin.\nSənə izzət.",
+          "references": "Matta 11:25–26",
+          "comment": "İsanın Ataya şükür etməsi – sadə minnətdarlığın modeli.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "praise",
+      "icon": "🔥",
+      "title": "Həmd duaları",
+      "color": "#D4A373",
+      "prayers": [
+        {
+          "id": "pr1",
+          "subtitle": "Sənin müqəddəsliyin üçün Sənə həmd edirəm",
+          "text": "Müqəddəs, müqəddəs, müqəddəsdir Hər şeyə qadir olan Rəbb Allah,\nO, var idi, var və gələcəkdir.\n\nSən izzətə, hörmətə və qüdrətə layiqsən, Rəbbim,\nçünki hər şeyi Sən yaratdın,\nvə hər şey Sənin iradənlə var və yaradılmışdır.\n\nTərif Sənə məxsusdur.\nİzzət Sənə məxsusdur.\nVə Sənin kimisi yoxdur.",
+          "references": "Vəhy 4:8,11",
+          "comment": "Göy varlıqlarının həmdi – tərifin əsas daşı.",
+          "image": ""
+        },
+        {
+          "id": "pr2",
+          "subtitle": "Müqəddəs, müqəddəs, müqəddəs",
+          "text": "Müqəddəs, müqəddəs, müqəddəsdir Hər şeyə qadir olan Rəbb Allah,\nO, var idi, var və gələcəkdir.\n\nSən izzətə, hörmətə və qüdrətə layiqsən, Rəbbim,\nçünki hər şeyi Sən yaratdın,\nvə hər şey Sənin iradənlə var və yaradılmışdır.",
+          "references": "Vəhy 4:8,11",
+          "comment": "Saf göylərdə ibadət.",
+          "image": ""
+        },
+        {
+          "id": "pr3",
+          "subtitle": "Sənin adın mübarək olsun",
+          "text": "Ey bütün yer üzü, Rəbbə səslən!\nSevinclə Rəbbə qulluq edin;\nOnun hüzuruna nida ilə gəlin!\nBilin ki, Rəbb Allahdır,\nO bizi yaradıb, biz Onunlarıq,\nbiz Onun xalqı və otlağının qoyunlarıyıq.\nŞükürlə Onun qapılarına,\nhəmdlə həyətlərinə girin.\nOna həmd edin, Onun adını mübarək sayın,\nçünki Rəbb xeyirxahdır:\nOnun mərhəməti əbədidir\nvə həqiqəti nəsildən-nəsilə qalır.",
+          "references": "Məzmur 99(100)",
+          "comment": "99-cu Məzmur – tərifə başlamaq üçün ən yaxşı məzmurlardan biridir. Başa düşülən dil, məna tamlığı.",
+          "image": ""
+        },
+        {
+          "id": "pr4",
+          "subtitle": "Sən tərifə layiqsən",
+          "text": "Sən izzətə, hörmətə və qüdrətə layiqsən, Rəbbim,\nçünki hər şeyi Sən yaratdın,\nvə hər şey Sənin iradənlə var və yaradılmışdır.\n\nBoğazlanmış Quzu qüdrət, var-dövlət,\nhikmət, güc, hörmət, izzət və xeyir-dua almağa layiqdir.\n\nVə göydə, yerdə, yerin altında və dənizdə olan hər bir məxluq –\nhər şey deyir:\nTaxtda oturana və Quzuya –\nxeyir-dua, hörmət, izzət və hakimiyyət əbədi əsrlər boyu.\nAmin.",
+          "references": "Vəhy 4:11; 5:12–13",
+          "comment": "Vəhy kitabından Quzuya həmd – bibliya tərifinin kulminasiyası.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "dedication",
+      "icon": "✨",
+      "title": "Həsr olunma duaları",
+      "color": "#9B2335",
+      "prayers": [
+        {
+          "id": "dd1",
+          "subtitle": "Həyatımı Sənə verirəm",
+          "text": "Al, Rəbbim, və qəbul et bütün azadlığımı,\nyaddaşımı, düşüncəmi və bütün iradəmi,\nsahib olduğum və malik olduğum hər şeyi.\nBütün bunları mənə Sən verdin – Rəbbim, Sənə qaytarıram.\nHər şey Sənindir – Öz iradənlə sərəncam ver.\nMənə ancaq Sənin məhəbbətini və lütfünü ver –\nbu mənə bəsdir.",
+          "references": "İqnasio Loyola, “Suscipe”, XVI əsr",
+          "comment": "İqnasio Loyolanın (1491–1556), yezuit ordeninin qurucusunun duası. Tam təslim olmağın radikal duası – Allaha bir hissəni deyil, hər şeyi vermək.",
+          "image": ""
+        },
+        {
+          "id": "dd2",
+          "subtitle": "Məni apar",
+          "text": "Mənə Sənin iradəni yerinə yetirməyi öyrət,\nçünki Sən mənim Allahımsan.\nSənin yaxşı Ruhun məni doğruluq diyarına aparsın.\n\nRəbbim, mən artıq öz ağlımla yaşamaq istəmirəm.\nMəni apar.\nMənim planım yox – Sənin planın.\nMənim yolum yox – Sənin yolun.\nMən Sənin ardınca gedirəm.",
+          "references": "Məzmur 142(143):10",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "dd3",
+          "subtitle": "Sənin iradənlə yaşamaq istəyirəm",
+          "text": "Mən artıq özümün deyil, Səninəm.\nMəni harada istəsən, ora qoy.\nMəni kimin yanında istəsən, onun yanına qoy.\nMənə etməyi – yaxud əzab çəkməyi ver.\nMənə Sənin üçün məşğul olmağı – yaxud Sənin üçün kənara qoyulmağı ver.\nMənə dolu olmağı – yaxud boş olmağı ver.\nMənə hər şeyə sahib olmağı – yaxud heç nəyə sahib olmağı ver.\nMən könüllü və bütün ürəklə hər şeyi Sənin iradənə və sərəncamına verirəm.",
+          "references": "Con Uesli, Əhd duası, XVIII əsr",
+          "comment": "Con Ueslinin (1703–1791), metodizmin qurucusunun Əhd duası. Metodist kilsələrində hər ilin əvvəlində Allahla əhdi yeniləmək üçün oxunur.",
+          "image": ""
+        },
+        {
+          "id": "dd4",
+          "subtitle": "Məni yeni insan et",
+          "text": "Ruhumu Sənin əllərinə tapşırıram.\n\nRəbbim, mən Sənə bir hissəni yox – hər şeyi verirəm.\nKeçmişim – Sənə.\nBu günüm – Sənə.\nGələcəyim – Sənə.\nMəni yeni insan et.\nKöhnənin yaxşılaşdırılmış versiyasını yox –\ntamamən yenisini.\nSənin düşündüyün insanı.",
+          "references": "Luka 23:46; 2 Korinflilər 5:17",
+          "comment": "İsanın çarmıxdakı sözləri. “Əgər kimsə Məsihdədirsə – o, yeni məxluqdur; köhnə şeylər keçdi, hər şey yenidir”.",
+          "image": ""
+        },
+        {
+          "id": "dd5",
+          "subtitle": "Ataya tam təslimiyyət",
+          "text": "Ata, özümü Sənin əllərinə tapşırıram.\nMənimlə nə istəsən, et.\nMən hər şeyə hazıram, hər şeyi qəbul edirəm.\nTəki Sənin iradən məndə yerinə yetsin.\nCanımı Sənin əllərinə tapşırıram.",
+          "references": "Şarl de Fukо",
+          "comment": "Ən güclü təvəkkül dualarından biri.",
+          "image": ""
+        },
+        {
+          "id": "dd6",
+          "subtitle": "Mənim Atam ol",
+          "text": "Ata, mən Sənin himayən altında olmağı seçirəm. Mənim Atam ol. Məni apar. Mənə Sənə güvənməyi və Sənin məhəbbətində yaşamağı öyrət.",
+          "references": "Yəhya 14:18; Romalılar 8:15",
+          "comment": "Yetimlikdən oğulluğa keçid duası.",
+          "image": ""
+        },
+        {
+          "id": "new_1776077342374",
+          "subtitle": "Rəbbim, məni Öz sülhünün aləti et",
+          "text": "Rəbbim, məni Öz sülhünün aləti et.\nNifrət olan yerdə, mənə məhəbbət əkməyi ver;\ninciklik olan yerdə – bağışlamağı;\nşübhə olan yerdə – imanı;\nümidsizlik olan yerdə – ümidi;\nqaranlıq olan yerdə – işığı;\nvə kədər olan yerdə – sevinci.\n\nEy göylərin Ağası, mənə o qədər də can atmaq vermə:\ntəsəlli tapmağa yox, təsəlli verməyə;\nbaşa düşülməyə yox, başa düşməyə;\nsevilgəyə yox, sevməyə.\nÇünki verməklə alırıq,\nbağışlamaqla bağışlanırıq\nvə ölməklə əbədi həyata doğuluruq.",
+          "references": "Fransisk Assizlinin duası",
+          "comment": "Fransisk Assizli (1181–1226). Fransiskan ordeninin qurucusu, mütləq yoxsulluğa və xidmətə həyatını həsr etmiş katolik müqəddəsi. Bu dua, əslində onun qələminə aid olmasa da, onun ruhunu – sülh, məhəbbət və tam təslimiyyət həsrətini ən dolğun şəkildə əks etdirir.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "faith-confession",
+      "icon": "⛪",
+      "title": "İman etirafı duaları",
+      "color": "#1E3A5F",
+      "prayers": [
+        {
+          "id": "fc1",
+          "subtitle": "İnanıram ki, Sən Allahsan",
+          "text": "Mən Allaha inanıram – hər şeyi başa düşdüyümə görə yox,\nçünki Sən Özünü mənə açdın.\nİnanıram ki, Sən varsan.\nİnanıram ki, hər şeyi Sən yaratdın.\nİnanıram ki, Sən məni görür və məni tanıyırsan.\nİmansız Allaha xoş gəlmək mümkün deyil.\nÇünki Allaha yaxınlaşan şəxs\nOnun var olduğuna\nvə Onu axtaranları mükafatlandırdığına iman etməlidir.",
+          "references": "İbranilər 11:6; Qanunun təkrarı 6:4",
+          "comment": "İmanın ilk addımı – anlamaq deyil, tanımaqdır.",
+          "image": ""
+        },
+        {
+          "id": "fc2",
+          "subtitle": "İnanıram ki, İsa Məsih Xilaskardır",
+          "text": "İnanıram ki, İsa Məsih – diri Allahın Oğludur.\nİnanıram ki, O mənim günahlarım üçün öldü\nvə ölülər arasından dirildi.\nİnanıram ki, göy altında xilas olmalı olduğumuz başqa bir ad yoxdur.\nO – yol, həqiqət və həyatdır.\nAtaya heç kəs, ancaq Onun vasitəsilə gəlir.\n\nRəbb İsa, etiraf edirəm: Sən mənim Xilaskarımsan.",
+          "references": "Həvarilərin işləri 4:12; Yəhya 14:6; Romalılar 10:9",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "fc3",
+          "subtitle": "Sənin Kəlamına inanıram",
+          "text": "Bütün Müqəddəs Yazı Allah tərəfindən ilham edilmişdir\nvə təlim, məzəmmət, islah, doğruluq tərbiyəsi üçün faydalıdır.\n\nSənin Kəlamın mənim ayağıma çıraq\nvə yolumuma işıqdır.\n\nRəbbim, mən Sənin Kəlamına inanıram.\nOndakı hər şey mənə aydın deyil.\nAmma mən Sənə öz dərrakəmdən daha çox güvənirəm.\nDanış – mən dinləyirəm.",
+          "references": "2 Timotey 3:16; Məzmur 118(119):105",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "fc4",
+          "subtitle": "Həyatımı Sənə etibar edirəm",
+          "text": "Bütün ürəyinlə Rəbbə güvən\nvə öz dərrakənə arxalanma.\nBütün yollarında Onu tanı,\nO, sənin yollarını düzəldəcək.\n\nRəbbim, həyatımı Sənə etibar edirəm.\nMənim planım yox – Sənin planın.\nMənim nəzarətim yox – Sənin rəhbərliyin.\nMəni apar – hətta yolu görmədikdə belə.",
+          "references": "Süleymanın məsəlləri 3:5–6",
+          "comment": "İman etirafı – təkcə sözlər deyil, nəzarəti təhvil verməkdir.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "lords-prayer",
+      "icon": "✝️",
+      "title": "Rəbbin duası",
+      "color": "#1B3A4B",
+      "prayers": [
+        {
+          "id": "lp1",
+          "subtitle": "Atamız",
+          "text": "Göylərdə olan Atamız!\nSənin adın müqəddəs tutulsun.\nSənin Padşahlığın gəlsin.\nGöydə olduğu kimi, yerdə də Sənin iradən olsun.\nGündəlik çörəyimizi bu gün bizə ver.\nBizə borclu olanları bağışladığımız kimi,\nSən də bizim borclarımızı bağışla.\nVə bizi sınağa çəkilməyə qoyma,\nancaq bini şərdən qurtar.\nÇünki Padşahlıq, güc və izzət əbədi olaraq Sənindir.\nAmin.",
+          "references": "Matta 6:9–13; Luka 11:2–4",
+          "comment": "Duada quruluş nümunəsi və duanın qısa ilahiyyatı. Duanın BÜTÜN növlərini ehtiva edir: ibadət (“Sənin adın müqəddəs tutulsun”), xahiş (“gündəlik çörəyimiz”), bağışlama (“bağışla”), qorunma (“bizi şərdən qurtar”).",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "morning-evening",
+      "icon": "🌅",
+      "title": "Səhər və axşam duaları",
+      "color": "#E8985E",
+      "prayers": [
+        {
+          "id": "me1",
+          "subtitle": "Səhər – etibar və istiqamət",
+          "text": "Sənə təşəkkür edirəm, Səmavi Atam,\nİsa Məsih, Sənin əziz Oğlun vasitəsilə,\nki, məni bu gecə hər cür şərdən və təhlükədən\nqorudun.\nVə Səndən xahiş edirəm:\nməni bu gün də günahdan və hər cür şərdən qoru ki,\nbütün həyatım və bütün işlərim Sənə xoş gəlsin.\nÇünki mən özümü, bədənimi və canımı, sahib olduğum hər şeyi\nSənin əllərinə tapşırıram.\nSənin müqəddəs mələyin mənimlə olsun ki,\nşər düşmənin mənim üzərimdə hakimiyyəti olmasın.\nAmin.",
+          "references": "Martin Lüter, səhər duası (Kiçik Katexizm, 1529)",
+          "comment": "Martin Lüterin Kiçik Katexizmdən səhər duası. Tarixin ən çox istifadə edilən protestant dualarından biridir. Lüter vəsiyyət etdi: “Sonra sevinclə işinə get, bir ilahi oxu”.",
+          "image": ""
+        },
+        {
+          "id": "me2",
+          "subtitle": "Axşam – minnətdarlıq və tövbə",
+          "text": "Sənə təşəkkür edirəm, Səmavi Atam,\nİsa Məsih, Sənin əziz Oğlun vasitəsilə,\nki, məni bu gün mərhəmətlə qorudun.\nVə Səndən xahiş edirəm:\nmənə bütün günahlarımı, səhv etdiyim hər şeyi bağışla.\nVə məni bu gecə mərhəmətlə qoru.\nÇünki mən özümü, bədənimi və canımı, sahib olduğum hər şeyi\nSənin əllərinə tapşırıram.\nSənin müqəddəs mələyin mənimlə olsun ki,\nşər düşmənin mənim üzərimdə hakimiyyəti olmasın.\nAmin.",
+          "references": "Martin Lüter, axşam duası (Kiçik Katexizm, 1529)",
+          "comment": "Lüterin axşam duası. Səhər duasının güzgüsüdür: səhər – gecəyə görə minnətdarlıq və gün üçün xahiş; axşam – günə görə minnətdarlıq və gecə üçün xahiş. Lüter əlavə edirdi: “Sonra rahatlıqla yat”.",
+          "image": ""
+        },
+        {
+          "id": "new_1776080423769",
+          "subtitle": "Yatsı duası",
+          "text": "Yoruldum, otağa gedirəm, Allah, gözlərimi yum,\nvə məhəbbətlə mənimlə ol, sadiq qoruyucum ol,\nmən bu gün şübhəsiz ki, Sənin qarşında günahkaram,\nbütün günahlarıma bağışlanma ver, bədənə yuxu, cana sülh ver!",
+          "references": "",
+          "comment": "Yatsı üçün uşaq duası",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "litanies",
+      "icon": "🔔",
+      "title": "Qısa yalvarışlar və litaniyalar",
+      "color": "#8B6914",
+      "prayers": [
+        {
+          "id": "lt1",
+          "subtitle": "Rəbbim, rəhm et",
+          "text": "Rəbbim, rəhm et.\nMəsih, rəhm et.\nRəbbim, rəhm et.\n\nMən layiq olduğum üçün xahiş etmirəm.\nMən Sənin mərhəmətli olduğun üçün xahiş edirəm.\nMənə – günahkara rəhm et.\nEvimə rəhm et.\nXalqıma rəhm et.\nDünyaya rəhm et.",
+          "references": "Məzmur 50(51):3; Luka 18:13; Matta 15:22",
+          "comment": "“Rəbbim, rəhm et” (Kyrie eleison) – ilk əsrlərə gedib çıxan ən qədim qısa dua. İstənilən vəziyyətə uyğundur: sevinc, kədər, çaşqınlıq.",
+          "image": ""
+        },
+        {
+          "id": "lt2",
+          "subtitle": "Rəbbim, məni təmizlə",
+          "text": "Məni züfa ilə təmizlə, pak olum;\nməni yu, qardan ağ olum.\nMənə sevinc və şadlıq eşitdirim ki,\nSənin tərəfindən əzilmiş sümüklərim sevinsin.\nÜzünü günahlarımdan döndər\nvə bütün təqsirlərimi yuyub təmizlə.",
+          "references": "Məzmur 50(51):9–11",
+          "comment": "50-ci Məzmurun davamı – təmizlənmə üçün qısa yalvarış.",
+          "image": ""
+        },
+        {
+          "id": "lt3",
+          "subtitle": "Rəbbim, məni yönləndir",
+          "text": "Mənə, Rəbbim, yollarını göstər\nvə mənə yollarımı öyrət.\nMəni Öz həqiqətinə yönəlt və öyrət,\nçünki Sən mənim xilasımın Allahısan;\nhər gün Sənə ümid bağlayıram.",
+          "references": "Məzmur 24(25):4–5",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "lt4",
+          "subtitle": "Rəbbim, evimi qoru",
+          "text": "Əgər Rəbb ev tikməzsə,\nonu tikənlər boş yerə zəhmət çəkərlər.\nRəbbim, mənim evimi tik.\nAiləmi qoru.\nƏtrafımızda divar ol.",
+          "references": "Məzmur 126(127):1",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "lt6",
+          "subtitle": "Rəbbim, duamı eşit",
+          "text": "Səsimlə Rəbbə səsləyirəm,\nsəsimlə Rəbbə yalvarıram.\nYalvarışımı Onun qarşısında tökürəm;\nkədərimi Ona açıram.\nRuhum məndə zəifləyəndə,\nSən mənim yolum bilirdin.",
+          "references": "Məzmur 141(142):2–4",
+          "comment": "",
+          "image": ""
+        },
+        {
+          "id": "lt8",
+          "subtitle": "Ürəklərimizi təmizlə",
+          "text": "Hər şeyə qadir Allah,\nbütün ürəklər Sənə açıqdır,\nbütün arzular məlumdur\nvə Səndən heç bir sirr gizli deyil –\nürəklərimizin düşüncələrini təmizlə\nÖz Müqəddəs Ruhunun ilhamı ilə ki,\nSəni tamamilə sevə bilək\nvə Sənin müqəddəs adını ləyaqətlə uca tutaq.",
+          "references": "Tomas Kranmer",
+          "comment": "Collect for Purity – klassika.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "sorrow",
+      "icon": "🌊",
+      "title": "Kədər və sınaqlarda dualar",
+      "color": "#4A4E69",
+      "prayers": [
+        {
+          "id": "sr1",
+          "subtitle": "Ağrılı olanda",
+          "text": "Nə vaxta kimi, Rəbbim, məni tamamilə unudacaqsan?\nNə vaxta kimi üzünü məndən gizlədəcəksən?\nNə vaxta kimi canımda qəm-qüssə saxlayım,\nürəyimdə kədər gecə-gündüz?\n\nBax, məni eşit, Rəbbim, Allahım!\nGözlərimi işıqlandır ki, ölüm yuxusuna dalmayım.\nMən isə Sənin mərhəmətinə ümid bağlayıram.\nÜrəyim Sənin xilasınla sevinəcək.",
+          "references": "Məzmur 12(13):1–4,6",
+          "comment": "12-ci Məzmur – ağrıda dua modeli: şikayət → xahiş → ümid. Allah bizim suallarımızı qınamır.",
+          "image": ""
+        },
+        {
+          "id": "sr2",
+          "subtitle": "İtki olanda",
+          "text": "Rəbbim, Allahım!\nGündüz səsləyirəm – Sən məni eşitmirsən,\ngecə – rahatlığım yoxdur.\nMən ürəkdən unudulmuşam, ölü kimi;\nmən – sınmış qab kimi.\nAmma Sənə, Rəbbim, ümid bağlayıram;\nmən deyirəm: Sən mənim Allahımsan.\nGünlərim Sənin əlindədir.",
+          "references": "Məzmur 21(22):3; Məzmur 30(31):13,15–16",
+          "comment": "21-ci Məzmur – Məsihin çarmıqdakı fəryadı. 30-cu Məzmur – tamam ümidsizlikdə dua. Amma qaranlıqda belə: “Sən mənim Allahımsan”.",
+          "image": ""
+        },
+        {
+          "id": "sr3",
+          "subtitle": "Güc olmayanda",
+          "text": "Əncir ağacı çiçəklənməsə belə\nvə üzümlərdə bar olmasa belə,\nzeytun ağacı xəyanət etsə belə\nvə tarlalar yemək verməsə belə,\nağılda qoyun qalmasa belə\nvə tövlələrdə iribuynuzlu heyvan qalmasa belə, –\namma mən yenə də Rəbdə sevinəcəyəm\nvə xilaskarım Allaha şad olacağam.\nRəbb Allah mənim gücümdür.",
+          "references": "Habaqquq 3:17–19",
+          "comment": "Habaqququn duası – hər şeyə baxmayaraq iman. Hər şey dağılanda – və o zaman da Rəbdə sevinəcəyəm.",
+          "image": ""
+        },
+        {
+          "id": "sr4",
+          "subtitle": "Qaranlıq olanda",
+          "text": "Rəbbim, xilasımın Allahı!\nGündüz və gecə Sənin qarşında səsləyirəm.\n Duam Sənin hüzuruna qədər gəlsin;\nyalvarışıma qulaq as,\nçünki canım fəlakətlərlə doydu\nvə həyatım cəhənnəm dibinə yaxınlaşdı.\nSən məni cəhənnəm çuxuruna,\nqaranlığa, uçuruma qoydun.\n\nAmma mən Sənə, Rəbbim, səsləyirəm.\nSən mənim qaranlıqdakı tək işığımsan.",
+          "references": "Məzmur 87(88):2–4,7",
+          "comment": "87-ci Məzmur – Müqəddəs Kitabın ən qaranlıq məzmuru. Ümidlə bitməyən yeganə məzmur. Amma duanın özü – artıq ümiddir.",
+          "image": ""
+        },
+        {
+          "id": "sr5",
+          "subtitle": "Dərinlikdə olanda",
+          "text": "Mən kədərimdən Rəbbə səslədim –\nvə O məni eşitdi.\nCəhənnəm qarnından fəryad etdim –\nvə Sən səsimi eşitdin.\nSən məni dərinliyə, dənizin ürəyinə atdın,\nvə sellər məni əhatə etdi.\nBütün suların və dalğaların üzərimdən keçdi.\nVə dedim: Sənin gözlərindən atıldım,\nancaq yenə Sənin müqəddəs məbədini görəcəyəm.\n\nCanım məndə zəifləyəndə,\nmən Səni, Rəbbimi, xatırladım.",
+          "references": "Yunus 2:3–8",
+          "comment": "Yunusun balığın qarnından duası – ümidsizliyin və Allaha qayıdışın ən dərin duası. Yunus – incikliklər haqqında yox, dərinlik, ümidsizlik və qayıdış haqqındadır.",
+          "image": ""
+        },
+        {
+          "id": "sr6",
+          "subtitle": "Həbsxanada səhər duası",
+          "text": "Allah, bu günün əvvəlində Sənə müraciət edirəm.\nMənə dua etməyə kömək et\nvə fikirlərimi Sənə cəmləşdir –\nmən bunu özüm edə bilmirəm.\nMəndə qaranlıq var, amma Sənin işığın var.\nMən təkəm, amma Sən məni tərk etmirsən.\nÜrəyim rahat deyil, amma Sənin sülhün var.\nMəndə acılıq var, amma Sənin səbrin var.\nMən Sənin yollarını başa düşmürəm,\namma Sən mənim yolum bilirsən.",
+          "references": "Ditrix Bonhoeffer, Teqel həbsxanasından dua, 1943",
+          "comment": "Bonhoeffer (1906–1945) – alman pastoru və ilahiyyatçısı, Hitlerə qarşı sui-qəsd iştirakçısı. Müharibə bitməsinə 2 həftə qalmış edam edilmişdir. Bu dualar həbsxanada yazılmışdır – maksimum real, dini fasad olmadan.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "intercession",
+      "icon": "❤️",
+      "title": "Şəfaət duaları",
+      "color": "#BC4749",
+      "prayers": [
+        {
+          "id": "ic1",
+          "subtitle": "Başqaları üçün / insanlar üçün",
+          "text": "Rəbbim, İbrahim Sənin qarşında dayanıb şəfaət etdiyi kimi –\nmən də sevdiklərim üçün Sənin qarşında dayanıram.\nMənim salehliyimə görə yox – Sənin mərhəmətinə görə.\nOnlara rəhm et.\nÖzünü onlara göstər.\nOnlara çatışmayanı ver.\nOnlara mənə mərhəmətli olduğun kimi mərhəmətli ol.",
+          "references": "Yaradılış 18:23–33",
+          "comment": "İbrahim Sodom üçün Allahla pazlıq edirdi. Cəsarətli şəfaət modeli.",
+          "image": ""
+        },
+        {
+          "id": "ic2",
+          "subtitle": "Kilsə üçün / imanlılar üçün",
+          "text": "Ata, mən Sənin qarşında diz çökürəm,\nSəndən göylərdə və yerdə hər bir ailə adlanır.\nQoy O, Öz izzətinin zənginliyinə görə sizə versin ki,\nOnun Ruhu ilə daxili varlığınızda möhkəmlənəsiniz,\niman vasitəsilə Məsih ürəklərinizdə məskən salsın ki,\nbütün müqəddəslərlə birlikdə dərk edə biləsiniz\neninin, uzunluğun, dərinliyin və hündürlüyün nə olduğunu\nvə hər cür anlayışı üstələyən Məsihin məhəbbətini anlayasınız\nki, Allahın bütün dolğunluğu ilə dolasınız.",
+          "references": "Efeslilər 3:14–19",
+          "comment": "Həvari Pavelin Efesdəki kilsə üçün duası. İmanlılar üçün şəfaət modeli – şeylər haqqında deyil, Allahı tanımaq haqqında.",
+          "image": ""
+        },
+        {
+          "id": "ic3",
+          "subtitle": "Xalq / cəmiyyət üçün",
+          "text": "Rəbbim, bu xalq böyük günah işlətdi.\nAmma onların günahını bağışla.\nYoxsa – məni də Öz kitabından sil.\n\nRəbbim, Musa öz xalqı üçün dayandığı kimi –\nmənə də mənim xalqım üçün dayanmağı ver.\nOnlardan üz döndərmə.\nOnları tərk etmə.\nOnlara rəhm et – Öz adının xatirinə.",
+          "references": "Çıxış 32:31–32; Saylar 14:13–19",
+          "comment": "Musa öz xalqı uğrunda silinməyə hazır idi. Fədakar şəfaət modeli.",
+          "image": ""
+        },
+        {
+          "id": "ic4",
+          "subtitle": "Cəsarət / xidmət üçün",
+          "text": "Ağa Allah, göyləri, yeri, dənizi və onlardakı hər şeyi yaradan!\nOnların hədələrinə bax və qullarına ver\nbütün cəsarətlə Sənin sözünü danışmağı,\nSən isə Öz əlini şəfa verməyə,\nnişanələr və möcüzələr göstərməyə\nMüqəddəs Oğlun İsanın adı ilə uzadırsan.",
+          "references": "Həvarilərin işləri 4:24,29–30",
+          "comment": "İlk həvarilərin, Məsih haqqında danışmaq qadağan edildikdə etdikləri dua. Onlar təhlükəsizlik istəmədilər – cəsarət istədilər.",
+          "image": ""
+        },
+        {
+          "id": "ic5",
+          "subtitle": "Əzab çəkənlər üçün",
+          "text": "Rəbbim, indi əzab çəkənlər üçün dua edirəm.\nXəstələr üçün – şəfa ver.\nAc qalanlar üçün – çörək ver.\nTənhalar üçün – təsəlli ver.\nTəqib olunanlar üçün – güc ver.\nÖlənlər üçün – sülh ver.\nSən hər təsəllinin Allahısan.\nAna oğluna təsəlli etdiyi kimi, Sən də onlara təsəlli ver.",
+          "references": "2 Korinflilər 1:3–4; Yeşaya 66:13",
+          "comment": "",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "icon": "🏠",
+      "title": "Ailə və yaxınlar üçün dualar",
+      "color": "#588157",
+      "prayers": [
+        {
+          "id": "fm1",
+          "subtitle": "Uşaqlar üçün",
+          "text": "Rəbbim, Anna uşaq üçün dua etdiyi kimi,\nvə Sən onu eşitdin –\nmən də övladlarım üçün dua edirəm.\nOnları qoru.\nOnları apar.\nOnlara Səni tanımağı ver.\nƏyyub hər səhər övladları üçün qurban gətirdiyi kimi –\nmən də hər gün onları Sənə əmanət edirəm.\nOnlar mənim olmazdan əvvəl Sənindirlər.",
+          "references": "1 Şamuel 1:10–11,27; Əyyub 1:5",
+          "comment": "Anna uşaq istədi və onu Allaha həsr etdi. Əyyub hər gün uşaqlar üçün – “hər ehtimala qarşı” dua edirdi.",
+          "image": ""
+        },
+        {
+          "id": "fm2",
+          "subtitle": "Evlilik üçün",
+          "text": "Rəbdən qorxan, Onun yollarında gedən hər kəs nə bəxtiyardır!\nArvadın evində bərəkətli üzüm kimi;\növladların süfrən ətrafında zeytun budaqları kimi.\nRəbdən qorxan insan belə xeyir-dua alar!\n\nRəbbim, evliliyimi xeyir-duala.\nBizə bir-birimizi Sənin bizi sevdiyin kimi sevməyi ver.\nBizə səbr, sədaqət və sevinc ver.",
+          "references": "Məzmur 127(128):1,3–4",
+          "comment": "127-ci Məzmur – ailəyə xeyir-dua. Ailə xoşbəxtliyinin əsası – Allah qorxusundadır.",
+          "image": ""
+        },
+        {
+          "id": "fm3",
+          "subtitle": "Valideynlər üçün",
+          "text": "Rəbb səni xeyir-dualasın və qorusun!\nRəbb üzünün nuru ilə sənə baxsın\nvə sənə rəhm etsin!\nRəbb üzünü sənə döndərsin\nvə sənə sülh versin!\n\nRəbbim, mən bu xeyir-duanı\nvalideynlərimin üzərinə deyirəm.\nOnları xeyir-duala. Onları qoru.\nOnlara sağlamlıq, sülh və Sənin yaxınlığını ver.",
+          "references": "Saylar 6:24–26",
+          "comment": "Harun xeyir-duası – ən qədim bibliya xeyir-duası. Kahinlər bunu xalqın üzərinə deyirdilər. Burada – valideynlər üçün dua kimi.",
+          "image": ""
+        },
+        {
+          "id": "fm4",
+          "subtitle": "Ev üçün",
+          "text": "Əgər Rəbb ev tikməzsə,\nonu tikənlər boş yerə zəhmət çəkərlər.\nƏgər Rəbb şəhəri qorumazsa,\ngözətçi boş yerə oyaq qalar.\n\nRəbbim, evimin təməli ol.\nAiləmin gözətçisi ol.\nSənsiz – hər şey boşdur.\nSəninlə – hər şey mümkündür.",
+          "references": "Məzmur 126(127):1",
+          "comment": "126-cı Məzmur – Allahsız insan səylərinin mənasızlığı haqqında. Ev divarlarla deyil, Allahın varlığı ilə tikilir.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "christocentric",
+      "icon": "☦️",
+      "title": "Məsih mərkəzli dualar",
+      "color": "#6A040F",
+      "prayers": [
+        {
+          "id": "cc1",
+          "subtitle": "Məsihə müraciət",
+          "text": "Rəbb İsa Məsih, Allahın Oğlu, mən günahkara rəhm et.\n\nSən dedin: «Bütün zəhmət çəkən və yükü ağır olanlar, Mənim yanıma gəlin, Mən sizə rahatlıq verərəm». Budur, mən bütün yorğunluğum, ağrım və yükümlə Sənin yanına gəlirəm.\n\nSən dedin: «Boyunduruğumu götürün və Məndən öyrənin, çünki Mən həlim və ürəkcə təvazökaram, canlarınıza rahatlıq tapacaqsınız». Mən Sənin boyunduruğunu qəbul edirəm – yük kimi deyil, Sənin məhəbbətinin yüngül yükü kimi.\n\nİsa, mənə Öz həlimliyini öyrət. Ürəyimi sakitləşdir. Mənə bilməyi ver ki, Sən Rəbbsən və mən Səninlə təhlükəsizlikdəyəm.",
+          "references": "Matta 11:28–30; Yəhya 17",
+          "comment": "İsanın Öz sözləri üzərində dua. Ağır olanda Onun yanına gəlməyə dəvət.",
+          "image": ""
+        },
+        {
+          "id": "cc2",
+          "subtitle": "Məsihlə münasibətə giriş",
+          "text": "Rəbb İsa, mən inanıram ki, Sən günahlarım üçün ölən və ölülər arasından dirilən Allahın Oğlusan.\n\nHəyatımın qapısını açıram. İçəri gir. Mənim Rəbbim və Xilaskarım ol.\n\nMən Səni dini bir fikir kimi deyil, diri Rəbb kimi qəbul edirəm. Sən məni Ataya övladlığa götürürsən. Sən mənə Allahın övladı adlanmaq hüququ verirsən.\n\nBu məhəbbətə görə Sənə təşəkkür edirəm. Mən Səninlə getməyə başlayıram.",
+          "references": "Yəhya 1:12; Yəhya 3:16",
+          "comment": "Təkcə çarmıx deyil – həm də qəbul, övladlığa götürmə, münasibətin başlanğıcı. İmanın ilk addımı üçün dua.",
+          "image": ""
+        },
+        {
+          "id": "cc3",
+          "subtitle": "Çarmıx üçün minnətdarlıq",
+          "text": "Rəbb İsa, çarmıx üçün Sənə təşəkkür edirəm.\n\nSən orada olmamalıydın. Sən pis bir şey etmədin. Amma Sən mənim yerimi tutdun. Sən mənim günahımı daşıdın. Sən mənim ölümümü qəbul etdin ki, mən Sənin həyatına malik olum.\n\nSəni döyəndə – mən sağaldılırdım. Səni məhkum edəndə – mən bağışlanırdım. Sən qışqıranda: «Ata, onları bağışla» – Sən mənim üçün xahiş edirdin.\n\nMən bu məhəbbəti anlaya bilmirəm. Amma onu qəbul edirəm. Və Sənə təşəkkür edirəm. Çarmıx mənim xilasımdır. Sənin qanın mənim təmizlənməmdir.\n\nTəşəkkür edirəm, İsa. Təşəkkür edirəm.",
+          "references": "Luka 23:34; Filipililər 2:5–11",
+          "comment": "Məsihin qurbanı üçün şükür duası.",
+          "image": ""
+        },
+        {
+          "id": "cc4",
+          "subtitle": "Onun ardınca getmək",
+          "text": "Rəbbim, məni Öz sülhünün aləti et.\nNifrət olan yerdə, mənə məhəbbət əkməyi ver.\nİnciklik olan yerdə – bağışlamağı.\nŞübhə olan yerdə – imanı.\nÜmidsizlik olan yerdə – ümidi.\nQaranlıq olan yerdə – işığı.\nKədər olan yerdə – sevinci.\n\nRəbbim, mənə o qədər də can atmaq vermə:\ntəsəlli tapmağa yox, təsəlli verməyə;\nbaşa düşülməyə yox, başa düşməyə;\nsevilgəyə yox, sevməyə.\nÇünki verməklə alırıq,\nbağışlamaqla bağışlanırıq\nvə ölməklə əbədi həyata doğuluruq.",
+          "references": "Sülh duası (Fransisk Assizliyə aid edilir, təxm. 1912)",
+          "comment": "Ən məşhur xristian sülh duası. Tarixən Fransisk Assizliyə aid olmasa da (ilk dəfə 1912-ci ildə nəşr olunub), onun həyat ruhunu dəqiq ifadə edir. Ana Tereza hər səhər onu oxuyurdu. Desmond Tutu bunu gündəlik duasının bir hissəsi adlandırırdı.",
+          "image": ""
+        },
+        {
+          "id": "cc5",
+          "subtitle": "Məndə qal, mən də Səndə",
+          "text": "Rəbb İsa, Sən dedin:\n«Məndə qalın, Mən də sizdə qalacağam.\nBudaq özündən bar verə bilməz,\ngər üzümdə qalmazsa –\nsiz də, əgər Məndə qalmazsanız, edə bilməzsiniz.\n Mənsiz heç bir şey edə bilməzsiniz.»\n\nMən Səndə qalmaq istəyirəm.\n Öz səylərimlə yox – Sənin məndəki həyatınla.\n Mənim gücümlə yox – Sənin Ruhunla.\n Məndə qal – və mənə bar verməyi ver.",
+          "references": "Yəhya 15:4–5; Qalatiyalılar 2:20",
+          "comment": "Məsihlə birlik duası – təkcə izləmə deyil, qalma. “Mənsiz heç bir şey edə bilməzsiniz”.",
+          "image": ""
+        },
+        {
+          "id": "cc6",
+          "subtitle": "Məni xatırla, Rəbbim",
+          "text": "Rəbb İsa, Padşahlığına gələndə məni xatırla.\n\nMən layiq deyiləm – amma Sən mərhəmətlisən. Mən layiq deyiləm – amma Sən çağırırsan. Çarmıxdakı quldur kimi, mən də Sənə deyirəm: məni xatırla.\n\nMənim əməllərimə görə deyil, Sənin məhəbbətinə görə. Mənim salehliyimə görə deyil, Sənin qanına görə.\n\nMəni bu gün xatırla – Sənin hüzurunda, Sənin bağışlamanda, Sənin sülhündə. Və saat gələndə, məni Sənin olduğun yerə apar.",
+          "references": "Luka 23:42; Bernard Klervolu",
+          "comment": "Müjdədən dua – son anda bağışlanan quldurun sözləri. Hər günahkar üçün ümid.",
+          "image": ""
+        },
+        {
+          "id": "cc7",
+          "subtitle": "İsa – ürəyimin şirinliyi",
+          "text": "İsa – ürəyimin şirinliyi,\ndiri bulaq, ağılın işığı,\nhər sevincdən üstün.\n\nRəbb İsa, mənim yanımda ol.\nBilik deyil – varlıq.\nSözlər deyil – Sən.",
+          "references": "Bernard Klervolu",
+          "comment": "Məsihə məhəbbətin ən gözəl dualarından biri.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "response",
+      "icon": "🚪",
+      "title": "Allaha cavab",
+      "color": "#2D3142",
+      "prayers": [
+        {
+          "id": "rs1",
+          "subtitle": "Rəbbim, Sənin ardınca getmək istəyirəm",
+          "text": "Rəbbim, mən Sənin haqqında eşitdim.\nSəni axtardım. Və budur – mən tapdım.\\Yoxsa daha doğrusu – Sən məni tapdın.\nVə indi cavab vermək istəyirəm.\nSənin ardınca getmək istəyirəm.\nQorxudan deyil – məhəbbətdən.\nVəzifədən deyil – qərardan.\nHəyatımı götür.\nMən keçmiş yoldan əl çəkirəm\nvə Səni seçirəm.",
+          "references": "Luka 9:23; Yəhya 1:12",
+          "comment": "Bu hiss deyil – bu iman, qərar və yolun başlanğıcıdır. Dua kitabı məlumatla deyil, seçimlə bitir.",
+          "image": ""
+        },
+        {
+          "id": "rs2",
+          "subtitle": "Mən Səni həyatıma qəbul edirəm",
+          "text": "Allah, mən inanıram ki, Sən Öz Oğlunu mənim üçün göndərdin.\nMən inanıram ki, İsa mənim günahlarım üçün öldü və dirildi.\nMən Onu öz Xilaskarım və Rəbbim kimi qəbul edirəm.\nHəyatıma daxil ol.\nGünahlarımı bağışla.\nMəni Özünə məxsus et.\nMən hər şeyi başa düşmürəm – amma inanıram.\nVə bu addımı atıram.",
+          "references": "Yəhya 3:16; Romalılar 10:9–10",
+          "comment": "Allahla münasibətə giriş – şəxsi iman qərarı. Bu, kitabın sonu deyil, yeni həyatın başlanğıcıdır.",
+          "image": ""
+        },
+        {
+          "id": "rs3",
+          "subtitle": "Amin – elə olsun",
+          "text": "Bunlara şəhadət edən deyir: Bəli, Mən tez gəlirəm!\nAmin. Bəli, gəl, Rəbb İsa!\n\nRəbbim, mən deyirəm: amin.\nElə olsun.\nHəyatımda Sənin iradən olsun.\nÜrəyimdə Sənin Padşahlığın olsun.\nMən bu gün və həmişə Sənin olum.\nAmin.",
+          "references": "Vəhy 22:20",
+          "comment": "Müqəddəs Kitabın sondan əvvəlki ayəsi. Bütün Kitab bir sözlə bitir: “Gəl”. Və bir cavabla: “Amin”.",
+          "image": ""
+        },
+        {
+          "id": "rs4",
+          "subtitle": "Susayan gəlsin",
+          "text": "Ruh və gəlin deyir: gəl!\nEşidən də desin: gəl!\nSusayan gəlsin,\nistəyən həyat suyunu pulsuz götürsün.\n\nRəbbim, mən susayıram.\nVə gəlirəm.",
+          "references": "Vəhy 22:17",
+          "comment": "Müqəddəs Kitabın son dəvəti. Bütün kitabın açarı: qapılar hər kəs üçün açıqdır.",
+          "image": ""
+        },
+        {
+          "id": "new_1776079166331",
+          "subtitle": "Rəbbim, etdiyin hər şeyə görə Sənə həmd edirəm",
+          "text": "Rəbbim, etdiyin hər şeyə görə Sənə həmd edirəm\nÇarmıx, qan, əzablar üçün Sənə təşəkkür edirəm\nSənin ardınca gedəcəyəm, hara çağırsan da\nRəbbim, Sənə həmd edirəm, yalnız Səninlə yaşayıram\n\nSənin alovun Sənə mane olan hər şeyi yandırsın\nMüqəddəs Ruh yağış kimi həyatıma tökülsün\nSənə həmd edirəm, bütün həyatımı Sənə həsr edirəm\nSən mənim Rəbbim İsasan\nRəbbim, Sənə sülh, sevinc, xilas üçün həmd edirəm,\nMərhəmət və səbrə görə təşəkkür edirəm,\nSən o qədər böyüksən ki, heç nə Səninlə müqayisə olunmur,\nİzzət və həmd Sənə!",
+          "references": "",
+          "comment": "“Rəbbim, etdiyin hər şeyə görə Sənə həmd edirəm” xristian nəğməsindən dua",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "repentance-heart",
+      "icon": "🪨",
+      "title": "Tövbə və ürəyin yumşaldılması",
+      "color": "#A0522D",
+      "prayers": [
+        {
+          "id": "rh1",
+          "subtitle": "Daş ürəyin yumşaldılması duası",
+          "text": "Ürəyimi sərtləşdirdiyim, daşlaşdırdığım üçün məni bağışla.\nİnsanları və Səni içəri buraxmayan divarlar üçün məni bağışla.\nMən Sənə və başqa insanlara qarşı yumşaq, yaşayan ürəyə sahib olmaq istəyirəm.\nMən Sənə ürəyimi yumşaltmağa və divarları yıxmağa izn verirəm.\nBu daş ürəyi götür və mənə ətdən ürək ver.\n\nMüqəddəs Ruh, gəl və indi məni Öz təsəllin və qayğınla doldur.\nGəl və həyatımın təməlinə etibarı bərpa et.\nMən özümü qorumaq əvəzinə, Sənə məni qorumağa izn verməyi seçirəm.",
+          "references": "Hezekiel 36:26; Yeremya 24:7",
+          "comment": "Daş ürək – avtomatik müdafiə mexanizmi. Onun ətdən ürəklə əvəz edilməsi üçün dua.",
+          "image": ""
+        },
+        {
+          "id": "rh2",
+          "subtitle": "Allahı inciklikdən azad etmə",
+          "text": "Səmavi Ata, Səni günahlandırdığım və mühakimə etdiyim üçün məni bağışla.\nÜrəyimin Sənə qarşı saxladığı şeylər üçün “Səni azad edirəm, Ata” sözlərini deməliyəm.\nSənin məhəbbətinə və məni azad etmək vədinə görə təşəkkür edirəm.\nAmin.",
+          "references": "Süleymanın məsəlləri 19:3",
+          "comment": "Allah gözləntilərimizi doğrultmadıqda, biz Ona inciklik edə bilərik. Bu dua Allahı günahlarımızdan azad etməyə kömək edir.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "lies-beliefs",
+      "icon": "🎭",
+      "title": "Yanlış inanclar",
+      "color": "#7B3F00",
+      "prayers": [
+        {
+          "id": "lb1",
+          "subtitle": "Aldanmaya qarşı dua",
+          "text": "Səmavi Ata, etiraf edirəm ki, yalanın atası tərəfindən aldanmışam və özüm də özümü aldatmışam.\nRəbb İsa Məsihin adı ilə dua edirəm ki, Sən tökülmüş qan və İsanın dirilməsi vasitəsilə bütün aldadıcı ruhları ifşa edəsən. Və mən indi Məsihlə birlikdə göylərdə əyləşdiyim üçün bütün aldadıcı ruhlara məni tərk etməyi əmr edirəm.\nİndi Səndən yalvarıram, Müqəddəs Ruh, məni araşdır və ürəyimi bil, məni bütün həqiqətə yönəlt.",
+          "references": "Yəhya 8:44; Efeslilər 2:6",
+          "comment": "Aldanmanı etiraf etmək və aldadıcı ruhlara getmək əmri.",
+          "image": ""
+        },
+        {
+          "id": "lb2",
+          "subtitle": "Yanlış inanclardan azadlıq duası",
+          "text": "Mən ____________________________________ yalanına inanmaq günahımı etiraf edirəm.\n\nMəndə bu allahsız inancın formalaşmasına təsir edənləri bağışlayıram.\n\nSəndən yalvarıram, Rəbb, bu allahsız inancı qəbul etdiyim, həyatımı ona əsaslanaraq yaşadığım və bu səbəbdən başqalarını mühakimə etdiyim üçün məni bağışla. Mən Sənin bağışlamanı qəbul edirəm.\n\nSənin bağışlamanın əsasında, Rəbb, mən bu yalana inandığım üçün özümü bağışlamağa qərar verirəm.\n\nMən bu allahsız inancdan əl çəkir və onunla razılığımı pozuram.\n\nMən qəbul etməyi, inanmağı və mənimsəməyi seçirəm ki, __________________ (Allahın Kəlamı bu barədə nə deyir) doğrudur.",
+          "references": "Romalılar 12:2; 2 Korinflilər 10:5",
+          "comment": "Etiraf, bağışlama, əl çəkmə və yalanı həqiqətlə əvəz etmə.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "father-god",
+      "icon": "👨‍👧",
+      "title": "Ata Allahla münasibət",
+      "color": "#1B3A4B",
+      "prayers": [
+        {
+          "id": "fg1",
+          "subtitle": "Ata haqqında yanlış obraz üçün tövbə",
+          "text": "Sənin qarşında tövbə edirəm, Səmavi Ata, Sənin mənim yerli atama bənzədiyimi düşündüyüm üçün...\n(Bağışlama zamanı açılan konkret məqamları daxil edin), məsələn: Sənin [Allah] uzaq, soyuq və əlçatmaz olduğunu, Sənin qəzəbli, pis və qorxulu olduğunu, Sənin ətrafında yumurta qabığında (və ya minalanmış sahədə) gəzmək məcburiyyətində olduğumu, Sənin mənim yanımda olmayacağını və ya mənə vaxt ayırmayacağını, Sənin sevgini/təsdiqini qazanmalı olduğumu, Sənin məni qorumayacağını, Sənin mənim üçün qayğı göstərməyəcəyini / Səndən mənə təminat verməyini istəyə bilməyəcəyimi.\nÇünki həqiqət budur ki...\" (İnanılan yalanı əvəz edən Ata Allahın xarakteri haqqında həqiqəti daxil edin...), məsələn:\n\nSən sevən Atasan, mənim gəlib dizlərinə atlanmağımı gözləyirsən. Sən heç də qəzəbli deyilsən... Sənin əhvalın yaxşıdır və Sən mənə sevinirsən. Sən nəinki əlçatansan, həm də ünsiyyətimizi səbirsizliklə gözləyirsən. Sən mənimlə vaxt keçirməyi və danışmağı sevirsən. Mənim Sənin sevgini qazanmağıma heç vaxt ehtiyac yoxdur. Sən məni inanılmaz və heyrətamiz olan əbədi məhəbbətlə sevirsən. Sən mənim qoruyucum və təminatçımsan, geriyə baxanda mənim üçün necə qayğı göstərdiyini görürəm.",
+          "references": "Yəhya 14:9; Romalılar 8:15",
+          "comment": "Yerli ata ilə təcrübə səbəbindən yaranmış Ata Allah haqqında yanlış təsəvvürləri əvəz etmə.",
+          "image": ""
+        }
+      ]
+    }
+  ],
+  "exportedAt": "2026-04-13T11:59:12.799Z"
+}
